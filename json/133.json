@@ -1,0 +1,3271 @@
+[
+    {
+        "props": {
+            "countryCode": "US",
+            "tld": "com",
+            "splitTreatments": {
+                "webStrainExplorer_nucleusImage_frontend": {
+                    "treatment": "inactive",
+                    "config": null
+                }
+            },
+            "__N_SSP": true,
+            "pageProps": {
+                "strains": [
+                    {
+                        "slug": "pucker",
+                        "id": 505757,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": 0,
+                                "percentile50": 0,
+                                "percentile75": 0
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": 1,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": 17,
+                                "percentile50": 17,
+                                "percentile75": 25
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "THC Dominant",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/pucker-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/pucker-flower.svg",
+                        "name": "Pucker",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/pucker-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/pucker-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505757,
+                        "subtitle": null,
+                        "symbol": "Puk",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {
+                            "caryophyllene": {
+                                "name": "caryophyllene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.166166666666667
+                            },
+                            "humulene": {
+                                "name": "humulene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0463666666666667
+                            },
+                            "limonene": {
+                                "name": "limonene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.1488
+                            },
+                            "linalool": {
+                                "name": "linalool",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.147833333333333
+                            },
+                            "myrcene": {
+                                "name": "myrcene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.808266666666667
+                            },
+                            "ocimene": {
+                                "name": "ocimene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0737666666666667
+                            },
+                            "pinene": {
+                                "name": "pinene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0626333333333333
+                            },
+                            "terpinolene": {
+                                "name": "terpinolene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0222333333333333
+                            }
+                        },
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "sour-g",
+                        "id": 505758,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": 0,
+                                "percentile50": 0,
+                                "percentile75": 0
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": 1,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": 18,
+                                "percentile50": 19,
+                                "percentile75": 21
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "THC Dominant",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/sour-g-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/sour-g-flower.svg",
+                        "name": "Sour G",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/sour-g-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/sour-g-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505758,
+                        "subtitle": null,
+                        "symbol": "SG",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {
+                            "caryophyllene": {
+                                "name": "caryophyllene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.217556108597285
+                            },
+                            "humulene": {
+                                "name": "humulene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0931367647058822
+                            },
+                            "limonene": {
+                                "name": "limonene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.2065
+                            },
+                            "linalool": {
+                                "name": "linalool",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.095745701357466
+                            },
+                            "myrcene": {
+                                "name": "myrcene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.366536764705882
+                            },
+                            "ocimene": {
+                                "name": "ocimene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0316196832579185
+                            },
+                            "pinene": {
+                                "name": "pinene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0916945701357468
+                            },
+                            "terpinolene": {
+                                "name": "terpinolene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0474320135746608
+                            }
+                        },
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "spruce",
+                        "id": 505759,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "Unknown",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/spruce-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/spruce-flower.svg",
+                        "name": "Spruce",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/spruce-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/spruce-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505759,
+                        "subtitle": null,
+                        "symbol": "Se",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "unplug",
+                        "id": 505760,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "Unknown",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/unplug-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/unplug-flower.svg",
+                        "name": "Unplug",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/unplug-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/unplug-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505760,
+                        "subtitle": null,
+                        "symbol": "Unp",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "zprite",
+                        "id": 505761,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": 0,
+                                "percentile50": 0,
+                                "percentile75": 0
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": 8,
+                                "percentile50": 10,
+                                "percentile75": 11
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "THC Dominant",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/zprite-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/zprite-flower.svg",
+                        "name": "Zprite",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/zprite-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/zprite-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505761,
+                        "subtitle": null,
+                        "symbol": "Zpr",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {
+                            "caryophyllene": {
+                                "name": "caryophyllene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.1715
+                            },
+                            "humulene": {
+                                "name": "humulene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0515
+                            },
+                            "limonene": {
+                                "name": "limonene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.048
+                            },
+                            "linalool": {
+                                "name": "linalool",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.036
+                            },
+                            "myrcene": {
+                                "name": "myrcene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.427
+                            },
+                            "ocimene": {
+                                "name": "ocimene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.046
+                            },
+                            "pinene": {
+                                "name": "pinene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.285
+                            },
+                            "terpinolene": {
+                                "name": "terpinolene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.1905
+                            }
+                        },
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "bonanza",
+                        "id": 505762,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "Unknown",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/bonanza-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/bonanza-flower.svg",
+                        "name": "Bonanza",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/bonanza-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/bonanza-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505762,
+                        "subtitle": null,
+                        "symbol": "Boa",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "buckets",
+                        "id": 505763,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "Unknown",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/buckets-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/buckets-flower.svg",
+                        "name": "Buckets",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/buckets-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/buckets-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505763,
+                        "subtitle": null,
+                        "symbol": "Bkt",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "corazon",
+                        "id": 505764,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": 0,
+                                "percentile50": 0,
+                                "percentile75": 0
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": 1,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": 21,
+                                "percentile50": 21,
+                                "percentile75": 21
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "THC Dominant",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/corazon-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/corazon-flower.svg",
+                        "name": "Corazon",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/corazon-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/corazon-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505764,
+                        "subtitle": null,
+                        "symbol": "Cz",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {
+                            "caryophyllene": {
+                                "name": "caryophyllene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.145
+                            },
+                            "humulene": {
+                                "name": "humulene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0642857142857143
+                            },
+                            "limonene": {
+                                "name": "limonene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.172142857142857
+                            },
+                            "linalool": {
+                                "name": "linalool",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0557142857142857
+                            },
+                            "myrcene": {
+                                "name": "myrcene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 1.45928571428571
+                            },
+                            "ocimene": {
+                                "name": "ocimene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0571428571428571
+                            },
+                            "pinene": {
+                                "name": "pinene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.297142857142857
+                            },
+                            "terpinolene": {
+                                "name": "terpinolene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0771428571428571
+                            }
+                        },
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "ddog-13",
+                        "id": 505765,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "Unknown",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/ddog-13-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/ddog-13-flower.svg",
+                        "name": "DDOG 13",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/ddog-13-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/ddog-13-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505765,
+                        "subtitle": null,
+                        "symbol": "D13",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "dozizoz",
+                        "id": 505766,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": 0,
+                                "percentile50": 0,
+                                "percentile75": 0
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": 1,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": 18,
+                                "percentile50": 20,
+                                "percentile75": 22
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "THC Dominant",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/dozizoz-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/dozizoz-flower.svg",
+                        "name": "Dozizoz",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/dozizoz-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/dozizoz-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505766,
+                        "subtitle": null,
+                        "symbol": "Dz",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {
+                            "caryophyllene": {
+                                "name": "caryophyllene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.11651775
+                            },
+                            "humulene": {
+                                "name": "humulene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.03600525
+                            },
+                            "limonene": {
+                                "name": "limonene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.112528
+                            },
+                            "linalool": {
+                                "name": "linalool",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.11900825
+                            },
+                            "myrcene": {
+                                "name": "myrcene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.277009
+                            },
+                            "ocimene": {
+                                "name": "ocimene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0125
+                            },
+                            "pinene": {
+                                "name": "pinene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.08150575
+                            },
+                            "terpinolene": {
+                                "name": "terpinolene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.5205
+                            }
+                        },
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "flodawg",
+                        "id": 505767,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "Unknown",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/flodawg-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/flodawg-flower.svg",
+                        "name": "Flodawg",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/flodawg-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/flodawg-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505767,
+                        "subtitle": null,
+                        "symbol": "Fa",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "g-purps",
+                        "id": 505768,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "Unknown",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/g-purps-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/g-purps-flower.svg",
+                        "name": "G Purps",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/g-purps-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/g-purps-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505768,
+                        "subtitle": null,
+                        "symbol": "GP",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "ice-man",
+                        "id": 505769,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": 0,
+                                "percentile50": 0,
+                                "percentile75": 0
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": 9,
+                                "percentile50": 9,
+                                "percentile75": 9
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "THC Dominant",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/ice-man-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/ice-man-flower.svg",
+                        "name": "Ice Man",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/ice-man-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/ice-man-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505769,
+                        "subtitle": null,
+                        "symbol": "IM",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {
+                            "caryophyllene": {
+                                "name": "caryophyllene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.02
+                            },
+                            "humulene": {
+                                "name": "humulene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.01
+                            },
+                            "limonene": {
+                                "name": "limonene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.02
+                            },
+                            "linalool": {
+                                "name": "linalool",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.03
+                            },
+                            "myrcene": {
+                                "name": "myrcene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.11
+                            },
+                            "ocimene": {
+                                "name": "ocimene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.01
+                            },
+                            "pinene": {
+                                "name": "pinene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.02
+                            },
+                            "terpinolene": {
+                                "name": "terpinolene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.03
+                            }
+                        },
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "klingon",
+                        "id": 505770,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "Unknown",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/klingon-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/klingon-flower.svg",
+                        "name": "Klingon",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/klingon-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/klingon-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505770,
+                        "subtitle": null,
+                        "symbol": "Kli",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "lion-og",
+                        "id": 505771,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": 0,
+                                "percentile50": 0,
+                                "percentile75": 0
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": 1,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": 21,
+                                "percentile50": 23,
+                                "percentile75": 23
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "THC Dominant",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/lion-og-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/lion-og-flower.svg",
+                        "name": "Lion OG",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/lion-og-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/lion-og-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505771,
+                        "subtitle": null,
+                        "symbol": "LOG",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {
+                            "caryophyllene": {
+                                "name": "caryophyllene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.4635
+                            },
+                            "humulene": {
+                                "name": "humulene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.104666666666667
+                            },
+                            "limonene": {
+                                "name": "limonene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.2995
+                            },
+                            "linalool": {
+                                "name": "linalool",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.085
+                            },
+                            "myrcene": {
+                                "name": "myrcene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.395833333333333
+                            },
+                            "ocimene": {
+                                "name": "ocimene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0206666666666667
+                            },
+                            "pinene": {
+                                "name": "pinene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.074
+                            },
+                            "terpinolene": {
+                                "name": "terpinolene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.025
+                            }
+                        },
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "mac-10",
+                        "id": 505772,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "Unknown",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/mac-10-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/mac-10-flower.svg",
+                        "name": "MAC #10",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/mac-10-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/mac-10-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505772,
+                        "subtitle": null,
+                        "symbol": "M1",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "chem-sour-face",
+                        "id": 506358,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": 0,
+                                "percentile50": 0,
+                                "percentile75": 0
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": 16,
+                                "percentile50": 16,
+                                "percentile75": 16
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "THC Dominant",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/chem-sour-face-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/chem-sour-face-flower.svg",
+                        "name": "Chem Sour Face",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/chem-sour-face-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/chem-sour-face-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 506358,
+                        "subtitle": null,
+                        "symbol": "CSF",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {
+                            "caryophyllene": {
+                                "name": "caryophyllene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.03
+                            },
+                            "humulene": {
+                                "name": "humulene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.03
+                            },
+                            "limonene": {
+                                "name": "limonene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.03
+                            },
+                            "linalool": {
+                                "name": "linalool",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.38
+                            },
+                            "myrcene": {
+                                "name": "myrcene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.13
+                            },
+                            "ocimene": {
+                                "name": "ocimene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.06
+                            },
+                            "pinene": {
+                                "name": "pinene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.06
+                            },
+                            "terpinolene": {
+                                "name": "terpinolene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.08
+                            }
+                        },
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "cherry-crasher",
+                        "id": 506359,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "Unknown",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/cherry-crasher-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/cherry-crasher-flower.svg",
+                        "name": "Cherry Crasher",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/cherry-crasher-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/cherry-crasher-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 506359,
+                        "subtitle": null,
+                        "symbol": "CyC",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "chocolate-chem",
+                        "id": 506361,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": 0,
+                                "percentile50": 0,
+                                "percentile75": 0
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": 1,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": 15,
+                                "percentile50": 17,
+                                "percentile75": 19
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "THC Dominant",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/chocolate-chem-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/chocolate-chem-flower.svg",
+                        "name": "Chocolate Chem",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/chocolate-chem-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/chocolate-chem-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 506361,
+                        "subtitle": null,
+                        "symbol": "CCh",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {
+                            "caryophyllene": {
+                                "name": "caryophyllene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.140474559975648
+                            },
+                            "humulene": {
+                                "name": "humulene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.050902492115516
+                            },
+                            "limonene": {
+                                "name": "limonene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.215628221167499
+                            },
+                            "linalool": {
+                                "name": "linalool",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0643262260163835
+                            },
+                            "myrcene": {
+                                "name": "myrcene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.245755496971731
+                            },
+                            "ocimene": {
+                                "name": "ocimene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0471736302415015
+                            },
+                            "pinene": {
+                                "name": "pinene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.142428751178274
+                            },
+                            "terpinolene": {
+                                "name": "terpinolene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.037364990769255
+                            }
+                        },
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "citrus-glueroy",
+                        "id": 506362,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "Unknown",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/citrus-glueroy-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/citrus-glueroy-flower.svg",
+                        "name": "Citrus Glueroy",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/citrus-glueroy-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/citrus-glueroy-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 506362,
+                        "subtitle": null,
+                        "symbol": "CiG",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "confucius-kush",
+                        "id": 506363,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": 0,
+                                "percentile50": 0,
+                                "percentile75": 0
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": 31,
+                                "percentile50": 31,
+                                "percentile75": 31
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "THC Dominant",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/confucius-kush-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/confucius-kush-flower.svg",
+                        "name": "Confucius Kush",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/confucius-kush-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/confucius-kush-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 506363,
+                        "subtitle": null,
+                        "symbol": "CoK",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {
+                            "caryophyllene": {
+                                "name": "caryophyllene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.03
+                            },
+                            "humulene": {
+                                "name": "humulene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.03
+                            },
+                            "limonene": {
+                                "name": "limonene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.03
+                            },
+                            "linalool": {
+                                "name": "linalool",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.03
+                            },
+                            "myrcene": {
+                                "name": "myrcene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.15
+                            },
+                            "ocimene": {
+                                "name": "ocimene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.06
+                            },
+                            "pinene": {
+                                "name": "pinene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.06
+                            },
+                            "terpinolene": {
+                                "name": "terpinolene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.14
+                            }
+                        },
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "cream-cake-43",
+                        "id": 506364,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "Unknown",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/cream-cake-43-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/cream-cake-43-flower.svg",
+                        "name": "Cream Cake #43",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/cream-cake-43-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/cream-cake-43-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 506364,
+                        "subtitle": null,
+                        "symbol": "CC4",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "crenshaw-melon",
+                        "id": 506365,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "Unknown",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/crenshaw-melon-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/crenshaw-melon-flower.svg",
+                        "name": "Crenshaw Melon",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/crenshaw-melon-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/crenshaw-melon-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 506365,
+                        "subtitle": null,
+                        "symbol": "CrM",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "day-wrecker-7",
+                        "id": 506366,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": 0,
+                                "percentile50": 0,
+                                "percentile75": 0
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": 1,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": 20,
+                                "percentile50": 20,
+                                "percentile75": 20
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "THC Dominant",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/day-wrecker-7-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/day-wrecker-7-flower.svg",
+                        "name": "Day Wrecker #7",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/day-wrecker-7-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/day-wrecker-7-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 506366,
+                        "subtitle": null,
+                        "symbol": "DW7",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {
+                            "caryophyllene": {
+                                "name": "caryophyllene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 1.18
+                            },
+                            "humulene": {
+                                "name": "humulene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.37
+                            },
+                            "limonene": {
+                                "name": "limonene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.48
+                            },
+                            "linalool": {
+                                "name": "linalool",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.09
+                            },
+                            "myrcene": {
+                                "name": "myrcene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.2
+                            },
+                            "ocimene": {
+                                "name": "ocimene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.02
+                            },
+                            "pinene": {
+                                "name": "pinene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.1
+                            },
+                            "terpinolene": {
+                                "name": "terpinolene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.08
+                            }
+                        },
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "diamond-master",
+                        "id": 506367,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "Unknown",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/diamond-master-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/diamond-master-flower.svg",
+                        "name": "Diamond Master",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/diamond-master-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/diamond-master-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 506367,
+                        "subtitle": null,
+                        "symbol": "DiM",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "double-og-chem",
+                        "id": 506368,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "Unknown",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/double-og-chem-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/double-og-chem-flower.svg",
+                        "name": "Double OG Chem",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/double-og-chem-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/double-og-chem-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 506368,
+                        "subtitle": null,
+                        "symbol": "DOC",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "dragon-s-layer",
+                        "id": 506369,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "Unknown",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/dragon-s-layer-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/dragon-s-layer-flower.svg",
+                        "name": "Dragon's Layer",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/dragon-s-layer-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/dragon-s-layer-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 506369,
+                        "subtitle": null,
+                        "symbol": "DaL",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "drunken-monkey",
+                        "id": 506370,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "Unknown",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/drunken-monkey-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/drunken-monkey-flower.svg",
+                        "name": "Drunken Monkey",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/drunken-monkey-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/drunken-monkey-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 506370,
+                        "subtitle": null,
+                        "symbol": "DrM",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "early-siskiyou",
+                        "id": 506371,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "Unknown",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/early-siskiyou-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/early-siskiyou-flower.svg",
+                        "name": "Early Siskiyou",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/early-siskiyou-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/early-siskiyou-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 506371,
+                        "subtitle": null,
+                        "symbol": "ES",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "ex-trophy-wife",
+                        "id": 506373,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "Unknown",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/ex-trophy-wife-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/ex-trophy-wife-flower.svg",
+                        "name": "Ex Trophy Wife",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/ex-trophy-wife-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/ex-trophy-wife-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 506373,
+                        "subtitle": null,
+                        "symbol": "ETW",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "the-woo-2",
+                        "id": 505664,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>The Woo 2 is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of The Woo 2 - if you&#39;ve smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "The Woo 2 is a hybrid marijuana strain. We're still learning about the flavors and effects of The Woo 2 - if you've smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/the-woo-2-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/the-woo-2-flower.svg",
+                        "name": "The Woo 2",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/the-woo-2-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/the-woo-2-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "The Woo 2",
+                        "strainId": 505664,
+                        "subtitle": null,
+                        "symbol": "Tw2",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "reign",
+                        "id": 505666,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Reign is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of Reign - if you&#39;ve smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "Reign is a hybrid marijuana strain. We're still learning about the flavors and effects of Reign - if you've smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/reign-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/reign-flower.svg",
+                        "name": "Reign",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/reign-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/reign-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Reign strain info",
+                        "strainId": 505666,
+                        "subtitle": null,
+                        "symbol": "Rgn",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    }
+                ],
+                "totalCount": 5153,
+                "tags": {
+                    "category": [
+                        {
+                            "displayName": "Indica",
+                            "slug": "indica",
+                            "category_slug": "categories"
+                        },
+                        {
+                            "displayName": "Hybrid",
+                            "slug": "hybrid",
+                            "category_slug": "categories"
+                        },
+                        {
+                            "displayName": "Sativa",
+                            "slug": "sativa",
+                            "category_slug": "categories"
+                        }
+                    ],
+                    "effect": [
+                        {
+                            "displayName": "Aroused",
+                            "slug": "aroused",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Creative",
+                            "slug": "creative",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Energetic",
+                            "slug": "energetic",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Euphoric",
+                            "slug": "euphoric",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Focused",
+                            "slug": "focused",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Giggly",
+                            "slug": "giggly",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Happy",
+                            "slug": "happy",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Hungry",
+                            "slug": "hungry",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Relaxed",
+                            "slug": "relaxed",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Sleepy",
+                            "slug": "sleepy",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Talkative",
+                            "slug": "talkative",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Tingly",
+                            "slug": "tingly",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Uplifted",
+                            "slug": "uplifted",
+                            "category_slug": "effects"
+                        }
+                    ],
+                    "flavor": [
+                        {
+                            "displayName": "Ammonia",
+                            "slug": "ammonia",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Apple",
+                            "slug": "apple",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Apricot",
+                            "slug": "apricot",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Berry",
+                            "slug": "berry",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Blueberry",
+                            "slug": "blueberry",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Blue Cheese",
+                            "slug": "blue-cheese",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Butter",
+                            "slug": "butter",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Cheese",
+                            "slug": "cheese",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Chemical",
+                            "slug": "chemical",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Chestnut",
+                            "slug": "chestnut",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Citrus",
+                            "slug": "citrus",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Coffee",
+                            "slug": "coffee",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Diesel",
+                            "slug": "diesel",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Earthy",
+                            "slug": "earthy",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Flowery",
+                            "slug": "flowery",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Grape",
+                            "slug": "grape",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Grapefruit",
+                            "slug": "grapefruit",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Honey",
+                            "slug": "honey",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Lavender",
+                            "slug": "lavender",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Lemon",
+                            "slug": "lemon",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Lime",
+                            "slug": "lime",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Mango",
+                            "slug": "mango",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Menthol",
+                            "slug": "menthol",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Mint",
+                            "slug": "mint",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Nutty",
+                            "slug": "nutty",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Orange",
+                            "slug": "orange",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Peach",
+                            "slug": "peach",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Pear",
+                            "slug": "pear",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Pepper",
+                            "slug": "pepper",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Pine",
+                            "slug": "pine",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Pineapple",
+                            "slug": "pineapple",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Plum",
+                            "slug": "plum",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Pungent",
+                            "slug": "pungent",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Rose",
+                            "slug": "rose",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Sage",
+                            "slug": "sage",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Skunk",
+                            "slug": "skunk",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Spicy/Herbal",
+                            "slug": "spicy-herbal",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Strawberry",
+                            "slug": "strawberry",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Sweet",
+                            "slug": "sweet",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Tar",
+                            "slug": "tar",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Tea",
+                            "slug": "tea",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Tobacco",
+                            "slug": "tobacco",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Tree fruit",
+                            "slug": "tree-fruit",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Tropical",
+                            "slug": "tropical",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Vanilla",
+                            "slug": "vanilla",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Violet",
+                            "slug": "violet",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Woody",
+                            "slug": "woody",
+                            "category_slug": "flavors"
+                        }
+                    ],
+                    "condition": [
+                        {
+                            "displayName": "ADD/ADHD",
+                            "slug": "add-adhd",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Alzheimer's",
+                            "slug": "alzheimers",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Anorexia",
+                            "slug": "anorexia",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Anxiety",
+                            "slug": "anxiety",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Arthritis",
+                            "slug": "arthritis",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Asthma",
+                            "slug": "asthma",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Bipolar disorder",
+                            "slug": "bipolar-disorder",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Cachexia",
+                            "slug": "cachexia",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Cancer",
+                            "slug": "cancer",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Crohn's disease",
+                            "slug": "crohns-disease",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Epilepsy",
+                            "slug": "epilepsy",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Fibromyalgia",
+                            "slug": "fibromyalgia",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Gastrointestinal disorder",
+                            "slug": "gastrointestinal-disorder",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Glaucoma",
+                            "slug": "glaucoma",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "HIV/AIDS",
+                            "slug": "hiv-aids",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Hypertension",
+                            "slug": "hypertension",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Migraines",
+                            "slug": "migraines",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Multiple sclerosis",
+                            "slug": "multiple-sclerosis",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Muscular dystrophy",
+                            "slug": "muscular-dystrophy",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Parkinson's",
+                            "slug": "parkinsons",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Phantom limb pain",
+                            "slug": "phantom-limb-pain",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "PMS",
+                            "slug": "pms",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "PTSD",
+                            "slug": "ptsd",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Spinal cord injury",
+                            "slug": "spinal-cord-injury",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Tinnitus",
+                            "slug": "tinnitus",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Tourette's syndrome",
+                            "slug": "tourettes-syndrome",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Cramps",
+                            "slug": "cramps",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Depression",
+                            "slug": "depression",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Eye pressure",
+                            "slug": "eye-pressure",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Fatigue",
+                            "slug": "fatigue",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Headaches",
+                            "slug": "headaches",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Inflammation",
+                            "slug": "inflammation",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Insomnia",
+                            "slug": "insomnia",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Lack of appetite",
+                            "slug": "lack-of-appetite",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Muscle spasms",
+                            "slug": "muscle-spasms",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Nausea",
+                            "slug": "nausea",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Pain",
+                            "slug": "pain",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Seizures",
+                            "slug": "seizures",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Spasticity",
+                            "slug": "spasticity",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Stress",
+                            "slug": "stress",
+                            "category_slug": "symptoms"
+                        }
+                    ],
+                    "symptom": [
+                        {
+                            "displayName": "Anxious",
+                            "slug": "anxious",
+                            "category_slug": "negatives"
+                        },
+                        {
+                            "displayName": "Dizzy",
+                            "slug": "dizzy",
+                            "category_slug": "negatives"
+                        },
+                        {
+                            "displayName": "Dry eyes",
+                            "slug": "dry-eyes",
+                            "category_slug": "negatives"
+                        },
+                        {
+                            "displayName": "Dry mouth",
+                            "slug": "dry-mouth",
+                            "category_slug": "negatives"
+                        },
+                        {
+                            "displayName": "Headache",
+                            "slug": "headache",
+                            "category_slug": "negatives"
+                        },
+                        {
+                            "displayName": "Paranoid",
+                            "slug": "paranoid",
+                            "category_slug": "negatives"
+                        }
+                    ]
+                },
+                "feelingsFiltered": [],
+                "canonicalUrl": "https://www.leafly.com/strains?page=133",
+                "pageUrl": "https://www.leafly.com/strains?page=133",
+                "sort": "popular",
+                "page": 133,
+                "error": {}
+            }
+        },
+        "page": "/strains",
+        "query": {
+            "page": "133"
+        },
+        "buildId": "sxgKAycpDWb1kEy6Cr8aB",
+        "assetPrefix": "https://public.leafly.com/web-strain-explorer",
+        "runtimeConfig": {
+            "SELF_HOSTNAME": "https://www.leafly.com",
+            "SELF_CA_HOSTNAME": "https://www.leafly.ca",
+            "CEPHALOPOD": "https://www.leafly.com",
+            "CONSUMER_API": "https://consumer-api.leafly.com/api",
+            "IMGIX_PUBLIC_URL": "https://leafly-public.imgix.net",
+            "IMGIX_IMAGES_URL": "https://images.leafly.com",
+            "IMGIX_CMS_STAGING_URL": "https://leafly-cms-staging.imgix.net",
+            "IMGIX_CMS_PRODUCTION_URL": " https://leafly-cms-production.imgix.net",
+            "ROLLBAR_POST_CLIENT_ITEM_TOKEN": "4687b93bfd4b4ffa9c17202c9509e99a",
+            "ENVIRONMENT": "production"
+        },
+        "isFallback": false,
+        "gssp": true,
+        "customServer": true,
+        "appGip": true,
+        "head": [
+            [
+                "meta",
+                {
+                    "charSet": "utf-8"
+                }
+            ],
+            [
+                "meta",
+                {
+                    "name": "viewport",
+                    "content": "width=device-width, initial-scale=1, minimum-scale=1, user-scalable=yes"
+                }
+            ],
+            [
+                "title",
+                {
+                    "children": "All marijuana strains | Leafly"
+                }
+            ],
+            [
+                "link",
+                {
+                    "rel": "canonical",
+                    "href": "https://www.leafly.com/strains?page=133"
+                }
+            ],
+            [
+                "link",
+                {
+                    "rel": "alternate",
+                    "href": "https://www.leafly.com/strains",
+                    "hrefLang": "en-us"
+                }
+            ],
+            [
+                "link",
+                {
+                    "rel": "alternate",
+                    "href": "https://www.leafly.ca/strains",
+                    "hrefLang": "en-ca"
+                }
+            ],
+            [
+                "meta",
+                {
+                    "name": "description",
+                    "content": "Use this list to browse through all cannabis strains, whether indica, sativa, or hybrid. Click through to discover and learn more about each of these different marijuana strains on Leafly."
+                }
+            ],
+            [
+                "meta",
+                {
+                    "property": "og:url",
+                    "content": "https://www.leafly.com/strains?page=133"
+                }
+            ],
+            [
+                "meta",
+                {
+                    "property": "og:description",
+                    "content": "Use this list to browse through all cannabis strains, whether indica, sativa, or hybrid. Click through to disc..."
+                }
+            ],
+            [
+                "meta",
+                {
+                    "property": "og:title",
+                    "content": "See a List of All Cannabis Strains | Leafly"
+                }
+            ],
+            [
+                "meta",
+                {
+                    "property": "og:image",
+                    "content": "https://leafly-public.s3-us-west-2.amazonaws.com/web-strain-explorer/explore-og-image.png"
+                }
+            ]
+        ]
+    }
+]

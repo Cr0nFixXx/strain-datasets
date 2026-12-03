@@ -1,0 +1,3026 @@
+[
+    {
+        "props": {
+            "countryCode": "US",
+            "tld": "com",
+            "splitTreatments": {
+                "webStrainExplorer_nucleusImage_frontend": {
+                    "treatment": "inactive",
+                    "config": null
+                }
+            },
+            "__N_SSP": true,
+            "pageProps": {
+                "strains": [
+                    {
+                        "slug": "freshwater-taffy",
+                        "id": 505511,
+                        "aka": null,
+                        "averageRating": 5,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Fresh Water Taffy is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of Fresh Water Taffy - if you&#39;ve smoked, dabbed or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "Fresh Water Taffy is a hybrid marijuana strain. We're still learning about the flavors and effects of Fresh Water Taffy - if you've smoked, dabbed or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/freshwater-taffy-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/freshwater-taffy-flower.svg",
+                        "name": "Fresh Water Taffy",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/freshwater-taffy-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/freshwater-taffy-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 1,
+                        "shortDescriptionPlain": "Fresh Water Taffy strain info",
+                        "strainId": 505511,
+                        "subtitle": null,
+                        "symbol": "Fwt",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "ogk-berry",
+                        "id": 505513,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": 0,
+                                "percentile50": 0,
+                                "percentile75": 0
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": 15,
+                                "percentile50": 15,
+                                "percentile75": 15
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "THC Dominant",
+                        "description": "<p>OGK Berry is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of OGK Berry - if you&#39;ve smoked, dabbed or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "OGK Berry is a hybrid marijuana strain. We're still learning about the flavors and effects of OGK Berry - if you've smoked, dabbed or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/ogk-berry-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/ogk-berry-flower.svg",
+                        "name": "OGK Berry",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/ogk-berry-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/ogk-berry-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "OGK Berry strain info",
+                        "strainId": 505513,
+                        "subtitle": null,
+                        "symbol": "Oby",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {
+                            "caryophyllene": {
+                                "name": "caryophyllene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.4213
+                            },
+                            "humulene": {
+                                "name": "humulene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.1856
+                            },
+                            "limonene": {
+                                "name": "limonene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.7159
+                            },
+                            "linalool": {
+                                "name": "linalool",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.01
+                            },
+                            "myrcene": {
+                                "name": "myrcene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.06437
+                            },
+                            "ocimene": {
+                                "name": "ocimene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.02
+                            },
+                            "pinene": {
+                                "name": "pinene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.3418
+                            },
+                            "terpinolene": {
+                                "name": "terpinolene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.022066
+                            }
+                        },
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "pineapple-faanta",
+                        "id": 505515,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": 0,
+                                "percentile50": 0,
+                                "percentile75": 0
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": 2,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": 21,
+                                "percentile50": 22,
+                                "percentile75": 23
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "THC Dominant",
+                        "description": "<p>Pineapple Faanta is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana</a> strain. We&#39;re still learning about the flavors and effects of Pineapple Faanta - if you&#39;ve smoked, dabbed or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "Pineapple Faanta is a hybrid marijuana strain. We're still learning about the flavors and effects of Pineapple Faanta - if you've smoked, dabbed or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/pineapple-faanta-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/pineapple-faanta-flower.svg",
+                        "name": "Pineapple Faanta",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/pineapple-faanta-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/pineapple-faanta-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Pineapple Faanta strain info",
+                        "strainId": 505515,
+                        "subtitle": null,
+                        "symbol": "Pfa",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {
+                            "caryophyllene": {
+                                "name": "caryophyllene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0018
+                            },
+                            "humulene": {
+                                "name": "humulene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0005
+                            },
+                            "limonene": {
+                                "name": "limonene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0055
+                            },
+                            "linalool": {
+                                "name": "linalool",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0002
+                            },
+                            "myrcene": {
+                                "name": "myrcene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0038
+                            },
+                            "ocimene": {
+                                "name": "ocimene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0322
+                            },
+                            "pinene": {
+                                "name": "pinene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0033
+                            },
+                            "terpinolene": {
+                                "name": "terpinolene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.015
+                            }
+                        },
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "macrib",
+                        "id": 505520,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Macrib is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of Macrib - if you&#39;ve smoked, dabbed or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "Macrib is a hybrid marijuana strain. We're still learning about the flavors and effects of Macrib - if you've smoked, dabbed or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/macrib-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/macrib-flower.svg",
+                        "name": "Macrib",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/macrib-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/macrib-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Macrib strain info",
+                        "strainId": 505520,
+                        "subtitle": null,
+                        "symbol": "Mab",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "egg-roll",
+                        "id": 505521,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Egg Roll is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of Egg Roll - if you&#39;ve smoked, dabbed or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "Egg Roll is a hybrid marijuana strain. We're still learning about the flavors and effects of Egg Roll - if you've smoked, dabbed or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/egg-roll-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/egg-roll-flower.svg",
+                        "name": "Egg Roll",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/egg-roll-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/egg-roll-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Egg Roll strain info",
+                        "strainId": 505521,
+                        "subtitle": null,
+                        "symbol": "Egr",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "skunk-valley-haze",
+                        "id": 505522,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Skunk Valley Haze is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of Skunk Valley Haze - if you&#39;ve smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "Skunk Valley Haze is a hybrid marijuana strain. We're still learning about the flavors and effects of Skunk Valley Haze - if you've smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/skunk-valley-haze-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/skunk-valley-haze-flower.svg",
+                        "name": "Skunk Valley Haze",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/skunk-valley-haze-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/skunk-valley-haze-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Skunk Valley Haze strain info",
+                        "strainId": 505522,
+                        "subtitle": null,
+                        "symbol": "Svh",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "khalifa-mints",
+                        "id": 505523,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Khalifa Mints is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of Khalifa Mints - if you&#39;ve smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "Khalifa Mints is a hybrid marijuana strain. We're still learning about the flavors and effects of Khalifa Mints - if you've smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/khalifa-mints-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/khalifa-mints-flower.svg",
+                        "name": "Khalifa Mints",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/khalifa-mints-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/khalifa-mints-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Khalifa Mints strain info",
+                        "strainId": 505523,
+                        "subtitle": null,
+                        "symbol": "Khm",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "the-y",
+                        "id": 505524,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>The Y is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of The Y - if you&#39;ve smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "The Y is a hybrid marijuana strain. We're still learning about the flavors and effects of The Y - if you've smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/the-y-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/the-y-flower.svg",
+                        "name": "The Y",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/the-y-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/the-y-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "The Y strain info",
+                        "strainId": 505524,
+                        "subtitle": null,
+                        "symbol": "Thy",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "red-vines",
+                        "id": 505526,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Red Vines is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of Red Vines - if you&#39;ve smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "Red Vines is a hybrid marijuana strain. We're still learning about the flavors and effects of Red Vines - if you've smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/red-vines-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/red-vines-flower.svg",
+                        "name": "Red Vines",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/red-vines-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/red-vines-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Red Vines strain info",
+                        "strainId": 505526,
+                        "subtitle": null,
+                        "symbol": "Rvn",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "kandahar-afgan",
+                        "id": 505528,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Kandahar Afghan is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of Kandahar Afghan - if you&#39;ve smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "Kandahar Afghan is a hybrid marijuana strain. We're still learning about the flavors and effects of Kandahar Afghan - if you've smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/kandahar-afgan-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/kandahar-afgan-flower.svg",
+                        "name": "Kandahar Afghan",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/kandahar-afgan-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/kandahar-afgan-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Kandahar Afghan strain info",
+                        "strainId": 505528,
+                        "subtitle": null,
+                        "symbol": "Kaf",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "vintage-pakistani-1",
+                        "id": 505529,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Vintage Pakistani 1 is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of Vintage Pakistani 1 - if you&#39;ve smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "Vintage Pakistani 1 is a hybrid marijuana strain. We're still learning about the flavors and effects of Vintage Pakistani 1 - if you've smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/vintage-pakistani-1-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/vintage-pakistani-1-flower.svg",
+                        "name": "Vintage Pakistani 1",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/vintage-pakistani-1-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/vintage-pakistani-1-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Vintage Pakistani 1 strain info",
+                        "strainId": 505529,
+                        "subtitle": null,
+                        "symbol": null,
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "monkey-balls",
+                        "id": 505530,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": 0,
+                                "percentile50": 0,
+                                "percentile75": 0
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": 21,
+                                "percentile50": 23,
+                                "percentile75": 25
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "THC Dominant",
+                        "description": "<p>Monkey Balls is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of Monkey Balls - if you&#39;ve smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "Monkey Balls is a hybrid marijuana strain. We're still learning about the flavors and effects of Monkey Balls - if you've smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/monkey-balls-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/monkey-balls-flower.svg",
+                        "name": "Monkey Balls",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/monkey-balls-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/monkey-balls-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Monkey Balls strain info",
+                        "strainId": 505530,
+                        "subtitle": null,
+                        "symbol": "Mob",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {
+                            "caryophyllene": {
+                                "name": "caryophyllene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.33595
+                            },
+                            "humulene": {
+                                "name": "humulene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.1104
+                            },
+                            "limonene": {
+                                "name": "limonene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0253
+                            },
+                            "linalool": {
+                                "name": "linalool",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.12535
+                            },
+                            "myrcene": {
+                                "name": "myrcene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.4381
+                            },
+                            "ocimene": {
+                                "name": "ocimene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.04515
+                            },
+                            "pinene": {
+                                "name": "pinene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0327
+                            },
+                            "terpinolene": {
+                                "name": "terpinolene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.09
+                            }
+                        },
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "sannies-jack",
+                        "id": 505531,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Sannie&#39;s Jack is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of Sannie&#39;s Jack - if you&#39;ve smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "Sannie's Jack is a hybrid marijuana strain. We're still learning about the flavors and effects of Sannie's Jack - if you've smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/sannies-jack-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/sannies-jack-flower.svg",
+                        "name": "Sannie's Jack",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/sannies-jack-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/sannies-jack-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Sannie's Jack strain info",
+                        "strainId": 505531,
+                        "subtitle": null,
+                        "symbol": "Saj",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "ok-ghani",
+                        "id": 505532,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>OK Ghani is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of OK Ghani - if you&#39;ve smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "OK Ghani is a hybrid marijuana strain. We're still learning about the flavors and effects of OK Ghani - if you've smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/ok-ghani-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/ok-ghani-flower.svg",
+                        "name": "OK Ghani",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/ok-ghani-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/ok-ghani-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "OK Ghani strain info",
+                        "strainId": 505532,
+                        "subtitle": null,
+                        "symbol": "Okg",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "95-silver-haze",
+                        "id": 505533,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>95 Silver Haze is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of 95 Silver Haze - if you&#39;ve smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "95 Silver Haze is a hybrid marijuana strain. We're still learning about the flavors and effects of 95 Silver Haze - if you've smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/95-silver-haze-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/95-silver-haze-flower.svg",
+                        "name": "95 Silver Haze",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/95-silver-haze-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/95-silver-haze-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "95 Silver Haze strain info",
+                        "strainId": 505533,
+                        "subtitle": null,
+                        "symbol": "95s",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "too-buku",
+                        "id": 505534,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Too Buku is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of Too Buku - if you&#39;ve smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "Too Buku is a hybrid marijuana strain. We're still learning about the flavors and effects of Too Buku - if you've smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/too-buku-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/too-buku-flower.svg",
+                        "name": "Too Buku",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/too-buku-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/too-buku-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Too Buku strain info",
+                        "strainId": 505534,
+                        "subtitle": null,
+                        "symbol": "Tbu",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "dead-bread",
+                        "id": 505535,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Dead Bread is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of Dead Bread - if you&#39;ve smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "Dead Bread is a hybrid marijuana strain. We're still learning about the flavors and effects of Dead Bread - if you've smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/dead-bread-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/dead-bread-flower.svg",
+                        "name": "Dead Bread",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/dead-bread-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/dead-bread-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Dead Bread strain info",
+                        "strainId": 505535,
+                        "subtitle": null,
+                        "symbol": "Dbr",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "purple-monkey-ghani",
+                        "id": 505536,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Purple Monkey Ghani is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of Purple Monkey Ghani - if you&#39;ve smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "Purple Monkey Ghani is a hybrid marijuana strain. We're still learning about the flavors and effects of Purple Monkey Ghani - if you've smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/purple-monkey-ghani-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/purple-monkey-ghani-flower.svg",
+                        "name": "Purple Monkey Ghani",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/purple-monkey-ghani-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/purple-monkey-ghani-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Purple Monkey Ghani strain info",
+                        "strainId": 505536,
+                        "subtitle": null,
+                        "symbol": "Pmg",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "buku-ghani",
+                        "id": 505537,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Buku Ghani is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain.</a> We&#39;re still learning about the flavors and effects of Buku Ghani - if you&#39;ve smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "Buku Ghani is a hybrid marijuana strain. We're still learning about the flavors and effects of Buku Ghani - if you've smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/buku-ghani-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/buku-ghani-flower.svg",
+                        "name": "Buku Ghani",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/buku-ghani-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/buku-ghani-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Buku Ghani strain info",
+                        "strainId": 505537,
+                        "subtitle": null,
+                        "symbol": "Bgh",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "monk-juice",
+                        "id": 505538,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": 0,
+                                "percentile50": 0,
+                                "percentile75": 0
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": 1,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": 22,
+                                "percentile50": 22,
+                                "percentile75": 22
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "THC Dominant",
+                        "description": "<p>Monk Juice is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of Monk Juice - if you&#39;ve smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "Monk Juice is a hybrid marijuana strain. We're still learning about the flavors and effects of Monk Juice - if you've smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/monk-juice-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/monk-juice-flower.svg",
+                        "name": "Monk Juice",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/monk-juice-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/monk-juice-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Monk Juice strain info",
+                        "strainId": 505538,
+                        "subtitle": null,
+                        "symbol": "Moj",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {
+                            "caryophyllene": {
+                                "name": "caryophyllene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.26
+                            },
+                            "humulene": {
+                                "name": "humulene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0857142857142857
+                            },
+                            "limonene": {
+                                "name": "limonene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.244285714285714
+                            },
+                            "linalool": {
+                                "name": "linalool",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0414285714285714
+                            },
+                            "myrcene": {
+                                "name": "myrcene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.854285714285714
+                            },
+                            "ocimene": {
+                                "name": "ocimene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0514285714285714
+                            },
+                            "pinene": {
+                                "name": "pinene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.207142857142857
+                            },
+                            "terpinolene": {
+                                "name": "terpinolene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 1.28857142857143
+                            }
+                        },
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "gods-paintbrush",
+                        "id": 505539,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>God&#39;s Paintbrush is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of God&#39;s Paintbrush - if you&#39;ve smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "God's Paintbrush is a hybrid marijuana strain. We're still learning about the flavors and effects of God's Paintbrush - if you've smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/gods-paintbrush-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/gods-paintbrush-flower.svg",
+                        "name": "God's Paintbrush",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/gods-paintbrush-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/gods-paintbrush-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "God's Paintbrush strain info",
+                        "strainId": 505539,
+                        "subtitle": null,
+                        "symbol": "Gop",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "goat-fuel",
+                        "id": 505540,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Goat Fuel is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of Goat Fuel - if you&#39;ve smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "Goat Fuel is a hybrid marijuana strain. We're still learning about the flavors and effects of Goat Fuel - if you've smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/goat-fuel-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/goat-fuel-flower.svg",
+                        "name": "Goat Fuel",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/goat-fuel-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/goat-fuel-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Goat Fuel strain info",
+                        "strainId": 505540,
+                        "subtitle": null,
+                        "symbol": "Gfu",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "nikah-3",
+                        "id": 505541,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Nikah #3 is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of Nikah #3&nbsp;- if you&#39;ve smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "Nikah #3 is a hybrid marijuana strain. We're still learning about the flavors and effects of Nikah #3\u00a0- if you've smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/nikah-3-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/nikah-3-flower.svg",
+                        "name": "Nikah #3",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/nikah-3-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/nikah-3-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Nikah #3 strain info",
+                        "strainId": 505541,
+                        "subtitle": null,
+                        "symbol": "Nk3",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "new-berry-6",
+                        "id": 505542,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>New Berry #6 is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of New Berry #6&nbsp; - if you&#39;ve smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "New Berry #6 is a hybrid marijuana strain. We're still learning about the flavors and effects of New Berry #6\u00a0 - if you've smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/new-berry-6-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/new-berry-6-flower.svg",
+                        "name": "New Berry #6",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/new-berry-6-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/new-berry-6-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "New Berry #6 strain info",
+                        "strainId": 505542,
+                        "subtitle": null,
+                        "symbol": "nb6",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "cosmic-serpent-10",
+                        "id": 505543,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Cosmic Serpent #10 is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of Cosmic Serpent #10 - if you&#39;ve smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "Cosmic Serpent #10 is a hybrid marijuana strain. We're still learning about the flavors and effects of Cosmic Serpent #10 - if you've smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/cosmic-serpent-10-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/cosmic-serpent-10-flower.svg",
+                        "name": "Cosmic Serpent #10",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/cosmic-serpent-10-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/cosmic-serpent-10-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Cosmic Serpent #10 strain info",
+                        "strainId": 505543,
+                        "subtitle": null,
+                        "symbol": "Csp",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "love-triangle-25",
+                        "id": 505544,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Love Triangle #25 is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of Love Triangle #25 - if you&#39;ve smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "Love Triangle #25 is a hybrid marijuana strain. We're still learning about the flavors and effects of Love Triangle #25 - if you've smoked, dabbed, or consumed this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/love-triangle-25-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/love-triangle-25-flower.svg",
+                        "name": "Love Triangle #25",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/love-triangle-25-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/love-triangle-25-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Love Triangle #25 strain info",
+                        "strainId": 505544,
+                        "subtitle": null,
+                        "symbol": "Ltg",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "deep-line-academy",
+                        "id": 505545,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Deep Line Academy is a <a href=\"/strains/lists/category/hybrid\">hybrid marijuana strain</a>. We&#39;re still learning about the flavors and effects of Deep Line Academy - if you&#39;ve smoked, dabbed, or consumed this strain before, tell us about it by leaving a review</p>\n\n<p>&nbsp;</p>",
+                        "descriptionPlain": "Deep Line Academy is a hybrid marijuana strain. We're still learning about the flavors and effects of Deep Line Academy - if you've smoked, dabbed, or consumed this strain before, tell us about it by leaving a review\n\n\u00a0",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/deep-line-academy-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/deep-line-academy-flower.svg",
+                        "name": "Deep Line Academy",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/deep-line-academy-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/deep-line-academy-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Deep Line Academy strain info",
+                        "strainId": 505545,
+                        "subtitle": null,
+                        "symbol": "Dla",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "sour-gas",
+                        "id": 505827,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "Unknown",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/sour-gas-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/sour-gas-flower.svg",
+                        "name": "Sour Gas",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/sour-gas-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/sour-gas-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505827,
+                        "subtitle": null,
+                        "symbol": "SrG",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "sour-ray",
+                        "id": 505828,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": 0,
+                                "percentile50": 0,
+                                "percentile75": 0
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": 15,
+                                "percentile50": 17,
+                                "percentile75": 19
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "THC Dominant",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/sour-ray-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/sour-ray-flower.svg",
+                        "name": "Sour Ray",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/sour-ray-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/sour-ray-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505828,
+                        "subtitle": null,
+                        "symbol": "SR",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {
+                            "caryophyllene": {
+                                "name": "caryophyllene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.2059
+                            },
+                            "humulene": {
+                                "name": "humulene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.09996
+                            },
+                            "limonene": {
+                                "name": "limonene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.42235
+                            },
+                            "linalool": {
+                                "name": "linalool",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.2006
+                            },
+                            "myrcene": {
+                                "name": "myrcene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.045085
+                            },
+                            "ocimene": {
+                                "name": "ocimene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0264
+                            },
+                            "pinene": {
+                                "name": "pinene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.2158
+                            },
+                            "terpinolene": {
+                                "name": "terpinolene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.030594
+                            }
+                        },
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "spark-og",
+                        "id": 505829,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": 0,
+                                "percentile50": 0,
+                                "percentile75": 0
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": 1,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": 17,
+                                "percentile50": 17,
+                                "percentile75": 17
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "THC Dominant",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/spark-og-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/spark-og-flower.svg",
+                        "name": "Spark OG",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/spark-og-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/spark-og-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505829,
+                        "subtitle": null,
+                        "symbol": "SOG",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {
+                            "caryophyllene": {
+                                "name": "caryophyllene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.702
+                            },
+                            "humulene": {
+                                "name": "humulene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.2298
+                            },
+                            "limonene": {
+                                "name": "limonene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.2117
+                            },
+                            "linalool": {
+                                "name": "linalool",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.04572
+                            },
+                            "myrcene": {
+                                "name": "myrcene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 1.134
+                            },
+                            "ocimene": {
+                                "name": "ocimene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.00915
+                            },
+                            "pinene": {
+                                "name": "pinene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.006875
+                            },
+                            "terpinolene": {
+                                "name": "terpinolene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.000196966666666667
+                            }
+                        },
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "squirr-t",
+                        "id": 505830,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "Unknown",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/squirr-t-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/squirr-t-flower.svg",
+                        "name": "Squirr't",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/squirr-t-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/squirr-t-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505830,
+                        "subtitle": null,
+                        "symbol": "Squ",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "starlord",
+                        "id": 505831,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "",
+                        "chemotype": "Unknown",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/starlord-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/starlord-flower.svg",
+                        "name": "Starlord",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/starlord-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/starlord-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": null,
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505831,
+                        "subtitle": null,
+                        "symbol": "Std",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    }
+                ],
+                "totalCount": 5153,
+                "tags": {
+                    "category": [
+                        {
+                            "displayName": "Indica",
+                            "slug": "indica",
+                            "category_slug": "categories"
+                        },
+                        {
+                            "displayName": "Hybrid",
+                            "slug": "hybrid",
+                            "category_slug": "categories"
+                        },
+                        {
+                            "displayName": "Sativa",
+                            "slug": "sativa",
+                            "category_slug": "categories"
+                        }
+                    ],
+                    "effect": [
+                        {
+                            "displayName": "Aroused",
+                            "slug": "aroused",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Creative",
+                            "slug": "creative",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Energetic",
+                            "slug": "energetic",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Euphoric",
+                            "slug": "euphoric",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Focused",
+                            "slug": "focused",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Giggly",
+                            "slug": "giggly",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Happy",
+                            "slug": "happy",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Hungry",
+                            "slug": "hungry",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Relaxed",
+                            "slug": "relaxed",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Sleepy",
+                            "slug": "sleepy",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Talkative",
+                            "slug": "talkative",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Tingly",
+                            "slug": "tingly",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Uplifted",
+                            "slug": "uplifted",
+                            "category_slug": "effects"
+                        }
+                    ],
+                    "flavor": [
+                        {
+                            "displayName": "Ammonia",
+                            "slug": "ammonia",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Apple",
+                            "slug": "apple",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Apricot",
+                            "slug": "apricot",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Berry",
+                            "slug": "berry",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Blueberry",
+                            "slug": "blueberry",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Blue Cheese",
+                            "slug": "blue-cheese",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Butter",
+                            "slug": "butter",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Cheese",
+                            "slug": "cheese",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Chemical",
+                            "slug": "chemical",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Chestnut",
+                            "slug": "chestnut",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Citrus",
+                            "slug": "citrus",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Coffee",
+                            "slug": "coffee",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Diesel",
+                            "slug": "diesel",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Earthy",
+                            "slug": "earthy",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Flowery",
+                            "slug": "flowery",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Grape",
+                            "slug": "grape",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Grapefruit",
+                            "slug": "grapefruit",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Honey",
+                            "slug": "honey",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Lavender",
+                            "slug": "lavender",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Lemon",
+                            "slug": "lemon",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Lime",
+                            "slug": "lime",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Mango",
+                            "slug": "mango",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Menthol",
+                            "slug": "menthol",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Mint",
+                            "slug": "mint",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Nutty",
+                            "slug": "nutty",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Orange",
+                            "slug": "orange",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Peach",
+                            "slug": "peach",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Pear",
+                            "slug": "pear",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Pepper",
+                            "slug": "pepper",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Pine",
+                            "slug": "pine",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Pineapple",
+                            "slug": "pineapple",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Plum",
+                            "slug": "plum",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Pungent",
+                            "slug": "pungent",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Rose",
+                            "slug": "rose",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Sage",
+                            "slug": "sage",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Skunk",
+                            "slug": "skunk",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Spicy/Herbal",
+                            "slug": "spicy-herbal",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Strawberry",
+                            "slug": "strawberry",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Sweet",
+                            "slug": "sweet",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Tar",
+                            "slug": "tar",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Tea",
+                            "slug": "tea",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Tobacco",
+                            "slug": "tobacco",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Tree fruit",
+                            "slug": "tree-fruit",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Tropical",
+                            "slug": "tropical",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Vanilla",
+                            "slug": "vanilla",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Violet",
+                            "slug": "violet",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Woody",
+                            "slug": "woody",
+                            "category_slug": "flavors"
+                        }
+                    ],
+                    "condition": [
+                        {
+                            "displayName": "ADD/ADHD",
+                            "slug": "add-adhd",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Alzheimer's",
+                            "slug": "alzheimers",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Anorexia",
+                            "slug": "anorexia",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Anxiety",
+                            "slug": "anxiety",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Arthritis",
+                            "slug": "arthritis",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Asthma",
+                            "slug": "asthma",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Bipolar disorder",
+                            "slug": "bipolar-disorder",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Cachexia",
+                            "slug": "cachexia",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Cancer",
+                            "slug": "cancer",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Crohn's disease",
+                            "slug": "crohns-disease",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Epilepsy",
+                            "slug": "epilepsy",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Fibromyalgia",
+                            "slug": "fibromyalgia",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Gastrointestinal disorder",
+                            "slug": "gastrointestinal-disorder",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Glaucoma",
+                            "slug": "glaucoma",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "HIV/AIDS",
+                            "slug": "hiv-aids",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Hypertension",
+                            "slug": "hypertension",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Migraines",
+                            "slug": "migraines",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Multiple sclerosis",
+                            "slug": "multiple-sclerosis",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Muscular dystrophy",
+                            "slug": "muscular-dystrophy",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Parkinson's",
+                            "slug": "parkinsons",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Phantom limb pain",
+                            "slug": "phantom-limb-pain",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "PMS",
+                            "slug": "pms",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "PTSD",
+                            "slug": "ptsd",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Spinal cord injury",
+                            "slug": "spinal-cord-injury",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Tinnitus",
+                            "slug": "tinnitus",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Tourette's syndrome",
+                            "slug": "tourettes-syndrome",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Cramps",
+                            "slug": "cramps",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Depression",
+                            "slug": "depression",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Eye pressure",
+                            "slug": "eye-pressure",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Fatigue",
+                            "slug": "fatigue",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Headaches",
+                            "slug": "headaches",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Inflammation",
+                            "slug": "inflammation",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Insomnia",
+                            "slug": "insomnia",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Lack of appetite",
+                            "slug": "lack-of-appetite",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Muscle spasms",
+                            "slug": "muscle-spasms",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Nausea",
+                            "slug": "nausea",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Pain",
+                            "slug": "pain",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Seizures",
+                            "slug": "seizures",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Spasticity",
+                            "slug": "spasticity",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Stress",
+                            "slug": "stress",
+                            "category_slug": "symptoms"
+                        }
+                    ],
+                    "symptom": [
+                        {
+                            "displayName": "Anxious",
+                            "slug": "anxious",
+                            "category_slug": "negatives"
+                        },
+                        {
+                            "displayName": "Dizzy",
+                            "slug": "dizzy",
+                            "category_slug": "negatives"
+                        },
+                        {
+                            "displayName": "Dry eyes",
+                            "slug": "dry-eyes",
+                            "category_slug": "negatives"
+                        },
+                        {
+                            "displayName": "Dry mouth",
+                            "slug": "dry-mouth",
+                            "category_slug": "negatives"
+                        },
+                        {
+                            "displayName": "Headache",
+                            "slug": "headache",
+                            "category_slug": "negatives"
+                        },
+                        {
+                            "displayName": "Paranoid",
+                            "slug": "paranoid",
+                            "category_slug": "negatives"
+                        }
+                    ]
+                },
+                "feelingsFiltered": [],
+                "canonicalUrl": "https://www.leafly.com/strains?page=143",
+                "pageUrl": "https://www.leafly.com/strains?page=143",
+                "sort": "popular",
+                "page": 143,
+                "error": {}
+            }
+        },
+        "page": "/strains",
+        "query": {
+            "page": "143"
+        },
+        "buildId": "sxgKAycpDWb1kEy6Cr8aB",
+        "assetPrefix": "https://public.leafly.com/web-strain-explorer",
+        "runtimeConfig": {
+            "SELF_HOSTNAME": "https://www.leafly.com",
+            "SELF_CA_HOSTNAME": "https://www.leafly.ca",
+            "CEPHALOPOD": "https://www.leafly.com",
+            "CONSUMER_API": "https://consumer-api.leafly.com/api",
+            "IMGIX_PUBLIC_URL": "https://leafly-public.imgix.net",
+            "IMGIX_IMAGES_URL": "https://images.leafly.com",
+            "IMGIX_CMS_STAGING_URL": "https://leafly-cms-staging.imgix.net",
+            "IMGIX_CMS_PRODUCTION_URL": " https://leafly-cms-production.imgix.net",
+            "ROLLBAR_POST_CLIENT_ITEM_TOKEN": "4687b93bfd4b4ffa9c17202c9509e99a",
+            "ENVIRONMENT": "production"
+        },
+        "isFallback": false,
+        "gssp": true,
+        "customServer": true,
+        "appGip": true,
+        "head": [
+            [
+                "meta",
+                {
+                    "charSet": "utf-8"
+                }
+            ],
+            [
+                "meta",
+                {
+                    "name": "viewport",
+                    "content": "width=device-width, initial-scale=1, minimum-scale=1, user-scalable=yes"
+                }
+            ],
+            [
+                "title",
+                {
+                    "children": "All marijuana strains | Leafly"
+                }
+            ],
+            [
+                "link",
+                {
+                    "rel": "canonical",
+                    "href": "https://www.leafly.com/strains?page=143"
+                }
+            ],
+            [
+                "link",
+                {
+                    "rel": "alternate",
+                    "href": "https://www.leafly.com/strains",
+                    "hrefLang": "en-us"
+                }
+            ],
+            [
+                "link",
+                {
+                    "rel": "alternate",
+                    "href": "https://www.leafly.ca/strains",
+                    "hrefLang": "en-ca"
+                }
+            ],
+            [
+                "meta",
+                {
+                    "name": "description",
+                    "content": "Use this list to browse through all cannabis strains, whether indica, sativa, or hybrid. Click through to discover and learn more about each of these different marijuana strains on Leafly."
+                }
+            ],
+            [
+                "meta",
+                {
+                    "property": "og:url",
+                    "content": "https://www.leafly.com/strains?page=143"
+                }
+            ],
+            [
+                "meta",
+                {
+                    "property": "og:description",
+                    "content": "Use this list to browse through all cannabis strains, whether indica, sativa, or hybrid. Click through to disc..."
+                }
+            ],
+            [
+                "meta",
+                {
+                    "property": "og:title",
+                    "content": "See a List of All Cannabis Strains | Leafly"
+                }
+            ],
+            [
+                "meta",
+                {
+                    "property": "og:image",
+                    "content": "https://leafly-public.s3-us-west-2.amazonaws.com/web-strain-explorer/explore-og-image.png"
+                }
+            ]
+        ]
+    }
+]

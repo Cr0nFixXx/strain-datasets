@@ -1,0 +1,3020 @@
+[
+    {
+        "props": {
+            "countryCode": "US",
+            "tld": "com",
+            "splitTreatments": {
+                "webStrainExplorer_nucleusImage_frontend": {
+                    "treatment": "inactive",
+                    "config": null
+                }
+            },
+            "__N_SSP": true,
+            "pageProps": {
+                "strains": [
+                    {
+                        "slug": "lemon-wookie-glue",
+                        "id": 505226,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Lemon Wookie Glue is a <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain made by crossing Lemon <a href=\"/strains/wookie\">Wookie</a> and <a href=\"/strains/original-glue\">Glue</a>. This strain is rich in terpenes, offering an lemon and pine flavors with a gassy aroma. If you love the classic and piney taste of <a href=\"/strains/jack-herer\">Jack Herer</a>, you&rsquo;ll love this strain too. Unlike Jack Herer, Lemon Wookie Glue will bring you down into a state of calm and relaxation.&nbsp;</p>",
+                        "descriptionPlain": "Lemon Wookie Glue is a hybrid marijuana strain made by crossing Lemon Wookie and Glue. This strain is rich in terpenes, offering an lemon and pine flavors with a gassy aroma. If you love the classic and piney taste of Jack Herer, you\u2019ll love this strain too. Unlike Jack Herer, Lemon Wookie Glue will bring you down into a state of calm and relaxation.\u00a0",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/lemon-wookie-glue-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/lemon-wookie-glue-flower.svg",
+                        "name": "Lemon Wookie Glue",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/lemon-wookie-glue-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/lemon-wookie-glue-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505226,
+                        "subtitle": null,
+                        "symbol": "Lwg",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "cbd-glue-tide",
+                        "id": 505227,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": 0,
+                                "percentile50": 0,
+                                "percentile75": 0
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": 1,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": 9,
+                                "percentile50": 10,
+                                "percentile75": 11
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "THC Dominant",
+                        "description": "<p>CBD Glue Tide is a <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain made by crossing CBD Tide with <a href=\"/strains/original-glue\">Glue</a>. This strain offers an even balance of CBD and THC. CBD Glue Tide features sour and gassy flavors. This strain will give you a buzz that is sedating and uplifting.</p>",
+                        "descriptionPlain": "CBD Glue Tide is a hybrid marijuana strain made by crossing CBD Tide with Glue. This strain offers an even balance of CBD and THC. CBD Glue Tide features sour and gassy flavors. This strain will give you a buzz that is sedating and uplifting.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/cbd-glue-tide-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/cbd-glue-tide-flower.svg",
+                        "name": "CBD Glue Tide",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/cbd-glue-tide-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/cbd-glue-tide-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505227,
+                        "subtitle": null,
+                        "symbol": "Cgt",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "orange-romulawi",
+                        "id": 505228,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Orange Romulawi is a <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain made by crossing Romulawi with African Orange. The result is a sativa-dominant strain with a fruity and citrus flavor. Growers say this strain is ideal for outdoor growing, particularly in California.</p>",
+                        "descriptionPlain": "Orange Romulawi is a hybrid marijuana strain made by crossing Romulawi with African Orange. The result is a sativa-dominant strain with a fruity and citrus flavor. Growers say this strain is ideal for outdoor growing, particularly in California.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/orange-romulawi-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/orange-romulawi-flower.svg",
+                        "name": "Orange Romulawi",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/orange-romulawi-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/orange-romulawi-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505228,
+                        "subtitle": null,
+                        "symbol": "Ori",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "romulawi-glue",
+                        "id": 505230,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Romulawi Glue is a <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain made by crossing Romulawi with <a href=\"/strains/original-glue\">Glue</a>. This strain originates from the Santa Cruz mountains in California and is known to produce dense buds. Romulawi Glue features a sweet grape flavor with a citrus aroma. This strain produces effects that are sedating and relaxing.&nbsp;</p>",
+                        "descriptionPlain": "Romulawi Glue is a hybrid marijuana strain made by crossing Romulawi with Glue. This strain originates from the Santa Cruz mountains in California and is known to produce dense buds. Romulawi Glue features a sweet grape flavor with a citrus aroma. This strain produces effects that are sedating and relaxing.\u00a0",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/romulawi-glue-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/romulawi-glue-flower.svg",
+                        "name": "Romulawi Glue",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/romulawi-glue-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/romulawi-glue-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505230,
+                        "subtitle": null,
+                        "symbol": "Rmg",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "og-princess-glue",
+                        "id": 505231,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>OG Princess Glue is an indica-dominant <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain made by crossing OG Gorilla Princess with Glue to produce an OG Kush-forward strain. OG Princess Glue is backed by a sweet and fruity flavor profile&nbsp;and a gassy aroma.</p>",
+                        "descriptionPlain": "OG Princess Glue is an indica-dominant hybrid marijuana strain made by crossing OG Gorilla Princess with Glue to produce an OG Kush-forward strain. OG Princess Glue is backed by a sweet and fruity flavor profile\u00a0and a gassy aroma.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/og-princess-glue-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/og-princess-glue-flower.svg",
+                        "name": "OG Princess Glue",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/og-princess-glue-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/og-princess-glue-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "OG Princess Glue",
+                        "strainId": 505231,
+                        "subtitle": null,
+                        "symbol": "Opg",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "m-con-glue",
+                        "id": 505233,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Indica",
+                        "chemotype": "Unknown",
+                        "description": "<p>M-Con Glue is an <a href=\"/strains/lists/category/indica\">indica</a> marijuana strain made by crossing M-Con with Glue. This strain has gassy terpenes and a high potency that will satisfy the most experienced cannabis users. M-Con Glue tastes sweet and earthy.</p>",
+                        "descriptionPlain": "M-Con Glue is an indica marijuana strain made by crossing M-Con with Glue. This strain has gassy terpenes and a high potency that will satisfy the most experienced cannabis users. M-Con Glue tastes sweet and earthy.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/m-con-glue-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/m-con-glue-flower.svg",
+                        "name": "M-Con Glue",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/m-con-glue-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/m-con-glue-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Indica",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "M-Con Glue strain info",
+                        "strainId": 505233,
+                        "subtitle": null,
+                        "symbol": "Mcg",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "dream-queen-glue",
+                        "id": 505237,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Dream Queen Glue is a <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain made by crossing <a href=\"/strains/dream-queen\">Dream Queen</a> with Glue. This strain features sweet, peppery flavors that are accented by a gassy aroma. Smoking Dream Queen Glue will leave you in a deep state of calm and relaxation.</p>",
+                        "descriptionPlain": "Dream Queen Glue is a hybrid marijuana strain made by crossing Dream Queen with Glue. This strain features sweet, peppery flavors that are accented by a gassy aroma. Smoking Dream Queen Glue will leave you in a deep state of calm and relaxation.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/dream-queen-glue-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/dream-queen-glue-flower.svg",
+                        "name": "Dream Queen Glue",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/dream-queen-glue-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/dream-queen-glue-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Dream Queen Glue strain info",
+                        "strainId": 505237,
+                        "subtitle": null,
+                        "symbol": "Dcg",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "orange-m-con",
+                        "id": 505239,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": 0,
+                                "percentile50": 0,
+                                "percentile75": 0
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": 10,
+                                "percentile50": 10,
+                                "percentile75": 10
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "THC Dominant",
+                        "description": "<p>Orange M-Con is a <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain made by crossing <a href=\"/strains/african-orange-glue\">African Orange</a> with <a href=\"/strains/m-con-glue\">M-Con</a>. This strain features earthy, citrus flavors and aromas. Orange M-Con provides balancing and uplifting effects, ideal for daytime use. Growers say this strain comes in dark green buds with thin fan leaves. Orange M-Con has a high calyx to leaf ratio, making it a great strain to grow.</p>",
+                        "descriptionPlain": "Orange M-Con is a hybrid marijuana strain made by crossing African Orange with M-Con. This strain features earthy, citrus flavors and aromas. Orange M-Con provides balancing and uplifting effects, ideal for daytime use. Growers say this strain comes in dark green buds with thin fan leaves. Orange M-Con has a high calyx to leaf ratio, making it a great strain to grow.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/orange-m-con-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/orange-m-con-flower.svg",
+                        "name": "Orange M-Con",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/orange-m-con-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/orange-m-con-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Orange M-Con strain info",
+                        "strainId": 505239,
+                        "subtitle": null,
+                        "symbol": "Omc",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "head-dog",
+                        "id": 505242,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Head Dog is a <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain bred by crossing <a href=\"/strains/headband\">Headband</a>&nbsp;with Guinness. This strain features floral aromas and skunky sweet flavors. In small doses, this strain&rsquo;s welcoming high will put you into a state of energetic euphoria &ndash; when smoked in large doses, it will quickly put you into a state of sedation.</p>",
+                        "descriptionPlain": "Head Dog is a hybrid marijuana strain bred by crossing Headband\u00a0with Guinness. This strain features floral aromas and skunky sweet flavors. In small doses, this strain\u2019s welcoming high will put you into a state of energetic euphoria \u2013 when smoked in large doses, it will quickly put you into a state of sedation.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/head-dog-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/head-dog-flower.svg",
+                        "name": "Head Dog",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/head-dog-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/head-dog-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Head Dog strain info",
+                        "strainId": 505242,
+                        "subtitle": null,
+                        "symbol": "Hdd",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "tony-rocky-horror",
+                        "id": 505243,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Tony Rocky Horror is a <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain made by crossing Triple <a href=\"/strains/purple-rhino\">Purple Rhino</a> and <a href=\"/strains/bear-creek-kush\">Bear Creek Kush</a>. This strain tastes like a sweet and fruity treat with an aroma reminiscent of fruit cocktail. Growers say Tony Rocky Horror has thick, sticky buds with purple undertones.</p>",
+                        "descriptionPlain": "Tony Rocky Horror is a hybrid marijuana strain made by crossing Triple Purple Rhino and Bear Creek Kush. This strain tastes like a sweet and fruity treat with an aroma reminiscent of fruit cocktail. Growers say Tony Rocky Horror has thick, sticky buds with purple undertones.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/tony-rocky-horror-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/tony-rocky-horror-flower.svg",
+                        "name": "Tony Rocky Horror",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/tony-rocky-horror-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/tony-rocky-horror-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Tony Rocky Horror strain info",
+                        "strainId": 505243,
+                        "subtitle": null,
+                        "symbol": "Trh",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "slymeball",
+                        "id": 505245,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Slymeball is a <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain made by crossing <a href=\"/strains/chernobyl\">Chernobyl</a> with Professor Moriarty. This strain features grape and lime flavors with just a hint of skunk. Growers say this strain puts out high quality results without forgoing quality. Slymeball buds have a thick and spongy texture with shades of purple and light green.</p>",
+                        "descriptionPlain": "Slymeball is a hybrid marijuana strain made by crossing Chernobyl with Professor Moriarty. This strain features grape and lime flavors with just a hint of skunk. Growers say this strain puts out high quality results without forgoing quality. Slymeball buds have a thick and spongy texture with shades of purple and light green.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/slymeball-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/slymeball-flower.svg",
+                        "name": "Slymeball",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/slymeball-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/slymeball-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Slymeball strain info",
+                        "strainId": 505245,
+                        "subtitle": null,
+                        "symbol": "Syl",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "monkey-massacre",
+                        "id": 505246,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Monkey Massacre is a <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain made by crossing Original Glue with Professor Moriarty. This strain tastes earthy, sour, and has a gassy aroma.</p>",
+                        "descriptionPlain": "Monkey Massacre is a hybrid marijuana strain made by crossing Original Glue with Professor Moriarty. This strain tastes earthy, sour, and has a gassy aroma.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/monkey-massacre-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/monkey-massacre-flower.svg",
+                        "name": "Monkey Massacre",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/monkey-massacre-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/monkey-massacre-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Monkey Massacre strain info",
+                        "strainId": 505246,
+                        "subtitle": null,
+                        "symbol": "Mym",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "butch",
+                        "id": 505247,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Butch is a <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain made by crossing <a href=\"/strains/mendo-breath\">Mendo Breath</a> with <a href=\"/strains/bear-creek-kush\">Bear Creek Kush</a>. This strain has a complex terpene profile, with flavors of blueberries, limes, and gas. Butch is known to provide relaxing effects.</p>",
+                        "descriptionPlain": "Butch is a hybrid marijuana strain made by crossing Mendo Breath with Bear Creek Kush. This strain has a complex terpene profile, with flavors of blueberries, limes, and gas. Butch is known to provide relaxing effects.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/butch-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/butch-flower.svg",
+                        "name": "Butch",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/butch-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/butch-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Butch strain info",
+                        "strainId": 505247,
+                        "subtitle": null,
+                        "symbol": "Buh",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "orange-tik-tak",
+                        "id": 505248,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Orange Tik Tak is a hybrid marijuana strain made by crossing Mendo Breath with Colorado Clementine. This strain tastes similar to the smell of orange soda.</p>",
+                        "descriptionPlain": "Orange Tik Tak is a hybrid marijuana strain made by crossing Mendo Breath with Colorado Clementine. This strain tastes similar to the smell of orange soda.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/orange-tik-tak-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/orange-tik-tak-flower.svg",
+                        "name": "Orange Tik Tak",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/orange-tik-tak-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/orange-tik-tak-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Orange Tik Tak strain info",
+                        "strainId": 505248,
+                        "subtitle": null,
+                        "symbol": "Ott",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "berry-tite",
+                        "id": 505249,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Berry Tite is a <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain made by crossing <a href=\"/strains/berries--crme\">Berries and Cream</a> with Mactite. This strain tastes tart and fruity with hints of strawberries and blueberries. This strain is an ideal choice for a midday pick-me-up.</p>",
+                        "descriptionPlain": "Berry Tite is a hybrid marijuana strain made by crossing Berries and Cream with Mactite. This strain tastes tart and fruity with hints of strawberries and blueberries. This strain is an ideal choice for a midday pick-me-up.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/berry-tite-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/berry-tite-flower.svg",
+                        "name": "Berry Tite",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/berry-tite-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/berry-tite-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Berry Tite strain info",
+                        "strainId": 505249,
+                        "subtitle": null,
+                        "symbol": "Bti",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "schromba",
+                        "id": 505250,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Schromba is a <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain made by crossing Schrom with Bubba Kush. This strain tastes like sweet lemon and pine with gassy undertones. Schromba is a great strain to end your day with.</p>",
+                        "descriptionPlain": "Schromba is a hybrid marijuana strain made by crossing Schrom with Bubba Kush. This strain tastes like sweet lemon and pine with gassy undertones. Schromba is a great strain to end your day with.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/schromba-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/schromba-flower.svg",
+                        "name": "Schromba",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/schromba-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/schromba-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Schromba strain info",
+                        "strainId": 505250,
+                        "subtitle": null,
+                        "symbol": "Sma",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "key-lime-kush",
+                        "id": 505251,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": 0,
+                                "percentile50": 0,
+                                "percentile75": 0
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": 1,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": 18,
+                                "percentile50": 18,
+                                "percentile75": 18
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "THC Dominant",
+                        "description": "<p>Key Lime Kush is a <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain made by crossing <a href=\"/strains/key-lime-pie\">Key Lime Pie</a> with <a href=\"/strains/bubba-kush\">Bubba Kush</a>. The strain tastes like citrus and has gassy undertones in the aroma. Key Lime Kush has resinous dark green buds and is generally regarded by growers as a well-rounded and impressive strain.</p>",
+                        "descriptionPlain": "Key Lime Kush is a hybrid marijuana strain made by crossing Key Lime Pie with Bubba Kush. The strain tastes like citrus and has gassy undertones in the aroma. Key Lime Kush has resinous dark green buds and is generally regarded by growers as a well-rounded and impressive strain.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/key-lime-kush-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/key-lime-kush-flower.svg",
+                        "name": "Key Lime Kush",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/key-lime-kush-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/key-lime-kush-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Key Lime Kush strain info",
+                        "strainId": 505251,
+                        "subtitle": null,
+                        "symbol": "Klk",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {
+                            "caryophyllene": {
+                                "name": "caryophyllene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.15285
+                            },
+                            "humulene": {
+                                "name": "humulene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.0474475
+                            },
+                            "limonene": {
+                                "name": "limonene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.45165
+                            },
+                            "linalool": {
+                                "name": "linalool",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.1727
+                            },
+                            "myrcene": {
+                                "name": "myrcene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.3832
+                            },
+                            "ocimene": {
+                                "name": "ocimene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.02
+                            },
+                            "pinene": {
+                                "name": "pinene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.1195775
+                            },
+                            "terpinolene": {
+                                "name": "terpinolene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.020265
+                            }
+                        },
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "silver-blaze",
+                        "id": 505252,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Silver Blaze is a <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain made by crossing <a href=\"/strains/do-si-dos\">Do-Si-Dos</a> with Professor Moriarty. This strain has rich, dark purple buds with orange pistils and silver trichomes. Silver Blaze is a visually appealing strain that puts of fruity and funky flavors.</p>",
+                        "descriptionPlain": "Silver Blaze is a hybrid marijuana strain made by crossing Do-Si-Dos with Professor Moriarty. This strain has rich, dark purple buds with orange pistils and silver trichomes. Silver Blaze is a visually appealing strain that puts of fruity and funky flavors.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/silver-blaze-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/silver-blaze-flower.svg",
+                        "name": "Silver Blaze",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/silver-blaze-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/silver-blaze-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Silver Blaze strain info",
+                        "strainId": 505252,
+                        "subtitle": null,
+                        "symbol": "Svb",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "mia-wallace",
+                        "id": 505253,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Mia Wallace is a <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain made by crossing <a href=\"/strains/bear-creek-kush\">Bear Creek Kush</a> with <a href=\"/strains/lamb-s-bread\">Lamb&rsquo;s Bread</a>. This strain is ideal for winding down at the end of the day. Mia Wallace provides calming effects and floral flavors.</p>",
+                        "descriptionPlain": "Mia Wallace is a hybrid marijuana strain made by crossing Bear Creek Kush with Lamb\u2019s Bread. This strain is ideal for winding down at the end of the day. Mia Wallace provides calming effects and floral flavors.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/mia-wallace-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/mia-wallace-flower.svg",
+                        "name": "Mia Wallace",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/mia-wallace-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/mia-wallace-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Mia Wallace strain info",
+                        "strainId": 505253,
+                        "subtitle": null,
+                        "symbol": "Miw",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "vincent-vega",
+                        "id": 505254,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Vincent Vega is a <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain made by crossing Van Gough with <a href=\"/strains/bear-creek-kush\">Bear Creek Kush</a>. This strain is bred to thrive in Pacific Northwest weather.</p>",
+                        "descriptionPlain": "Vincent Vega is a hybrid marijuana strain made by crossing Van Gough with Bear Creek Kush. This strain is bred to thrive in Pacific Northwest weather.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/vincent-vega-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/vincent-vega-flower.svg",
+                        "name": "Vincent Vega",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/vincent-vega-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/vincent-vega-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Vincent Vega strain info",
+                        "strainId": 505254,
+                        "subtitle": null,
+                        "symbol": "Vcv",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "blazentine",
+                        "id": 505255,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Blazentine is a <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain made by crossing <a href=\"/strains/silver-blaze\">Silver Blaze</a> and <a href=\"/strains/colorado-clementines\">Colorado Clementine</a>. This strain carries influences from Silver Blaze, offering big chunky buds and an orange soda terpene profile. Blazentine nugs are light green and purple.</p>",
+                        "descriptionPlain": "Blazentine is a hybrid marijuana strain made by crossing Silver Blaze and Colorado Clementine. This strain carries influences from Silver Blaze, offering big chunky buds and an orange soda terpene profile. Blazentine nugs are light green and purple.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/blazentine-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/blazentine-flower.svg",
+                        "name": "Blazentine",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/blazentine-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/blazentine-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Blazentine strain info",
+                        "strainId": 505255,
+                        "subtitle": null,
+                        "symbol": "Bzt",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "inspector-lestrade",
+                        "id": 505258,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Inspector Lestrade is a <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain made by crossing <a href=\"/strains/larry-bird-kush\">Larry Bird</a> and Professor Moriarty. Growers say this strain has frosty buds that have a soft and sweet terpene profile that tastes like honey. Inspector Lestrade has dense calyxes that take on a rich green and purple color.</p>",
+                        "descriptionPlain": "Inspector Lestrade is a hybrid marijuana strain made by crossing Larry Bird and Professor Moriarty. Growers say this strain has frosty buds that have a soft and sweet terpene profile that tastes like honey. Inspector Lestrade has dense calyxes that take on a rich green and purple color.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/inspector-lestrade-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/inspector-lestrade-flower.svg",
+                        "name": "Inspector Lestrade",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/inspector-lestrade-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/inspector-lestrade-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Inspector Lestrade strain info",
+                        "strainId": 505258,
+                        "subtitle": null,
+                        "symbol": "Isl",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "guido-kush",
+                        "id": 288,
+                        "aka": null,
+                        "averageRating": 4,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": 0,
+                                "percentile50": 0,
+                                "percentile75": 0
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": 1,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": 19,
+                                "percentile50": 20,
+                                "percentile75": 21
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Indica",
+                        "chemotype": "THC Dominant",
+                        "description": "",
+                        "descriptionPlain": null,
+                        "distanceMi": null,
+                        "effects": {
+                            "euphoric": {
+                                "name": "euphoric",
+                                "icon": "https://via.placeholder.com/150",
+                                "votes": 5,
+                                "score": 0.934554247937156,
+                                "type": "effect"
+                            },
+                            "relaxed": {
+                                "name": "relaxed",
+                                "icon": "https://via.placeholder.com/150",
+                                "votes": 4,
+                                "score": -0.316466280106327,
+                                "type": "effect"
+                            },
+                            "uplifted": {
+                                "name": "uplifted",
+                                "icon": "https://via.placeholder.com/150",
+                                "votes": 3,
+                                "score": -0.1950679693519,
+                                "type": "effect"
+                            },
+                            "sleepy": {
+                                "name": "sleepy",
+                                "icon": "https://via.placeholder.com/150",
+                                "votes": 3,
+                                "score": 0.82228959247479,
+                                "type": "effect"
+                            },
+                            "hungry": {
+                                "name": "hungry",
+                                "icon": "https://via.placeholder.com/150",
+                                "votes": 2,
+                                "score": 0.221887454938321,
+                                "type": "effect"
+                            },
+                            "happy": {
+                                "name": "happy",
+                                "icon": "https://via.placeholder.com/150",
+                                "votes": 2,
+                                "score": -1.64552084623167,
+                                "type": "effect"
+                            },
+                            "creative": {
+                                "name": "creative",
+                                "icon": "https://via.placeholder.com/150",
+                                "votes": 2,
+                                "score": -0.205009943662832,
+                                "type": "effect"
+                            },
+                            "talkative": {
+                                "name": "talkative",
+                                "icon": "https://via.placeholder.com/150",
+                                "votes": 1,
+                                "score": -0.420196838989083,
+                                "type": "effect"
+                            },
+                            "focused": {
+                                "name": "focused",
+                                "icon": "https://via.placeholder.com/150",
+                                "votes": 1,
+                                "score": -0.784215291745633,
+                                "type": "effect"
+                            },
+                            "energetic": {
+                                "name": "energetic",
+                                "icon": "https://via.placeholder.com/150",
+                                "votes": 1,
+                                "score": -0.5809596375754,
+                                "type": "effect"
+                            },
+                            "aroused": {
+                                "name": "aroused",
+                                "icon": "https://via.placeholder.com/150",
+                                "votes": 1,
+                                "score": 0.0728317975195487,
+                                "type": "effect"
+                            },
+                            "tingly": {
+                                "name": "tingly",
+                                "icon": "https://via.placeholder.com/150",
+                                "votes": 0,
+                                "score": -1.25084784016567,
+                                "type": "effect"
+                            },
+                            "giggly": {
+                                "name": "giggly",
+                                "icon": "https://via.placeholder.com/150",
+                                "votes": 0,
+                                "score": -1.30814089972567,
+                                "type": "effect"
+                            }
+                        },
+                        "energizeScore": -0.357332814130326,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/guido-kush-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/guido-kush-flower.svg",
+                        "name": "Guido Kush",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/guido-kush-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/guido-kush-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Indica",
+                        "populationRank": null,
+                        "reviewCount": 12,
+                        "shortDescriptionPlain": null,
+                        "strainId": 288,
+                        "subtitle": null,
+                        "symbol": "Gui",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {
+                            "caryophyllene": {
+                                "name": "caryophyllene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.34115
+                            },
+                            "humulene": {
+                                "name": "humulene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.12415
+                            },
+                            "limonene": {
+                                "name": "limonene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.55815
+                            },
+                            "linalool": {
+                                "name": "linalool",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.1756
+                            },
+                            "myrcene": {
+                                "name": "myrcene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.4411
+                            },
+                            "ocimene": {
+                                "name": "ocimene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.006
+                            },
+                            "pinene": {
+                                "name": "pinene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.1634
+                            },
+                            "terpinolene": {
+                                "name": "terpinolene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.03735
+                            }
+                        },
+                        "topEffect": "Euphoric",
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "sweet-wife",
+                        "id": 505287,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Sweet Wife is a sativa-dominant <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain from Trilogene Seeds made by crossing Sweet Grass with <a href=\"/strains/the-wife\">The Wife</a>. This strain has an aroma that smells like lemon, cheese, and funk. Sweet Wife lingers in your nostrils with soft and pleasant notes of pepper and garlic. The taste is spicy with a peppery exhale. Growers say Sweet Wife has uniform buds that have lime green accents and orange hairs.</p>",
+                        "descriptionPlain": "Sweet Wife is a sativa-dominant hybrid marijuana strain from Trilogene Seeds made by crossing Sweet Grass with The Wife. This strain has an aroma that smells like lemon, cheese, and funk. Sweet Wife lingers in your nostrils with soft and pleasant notes of pepper and garlic. The taste is spicy with a peppery exhale. Growers say Sweet Wife has uniform buds that have lime green accents and orange hairs.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/sweet-wife-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/sweet-wife-flower.svg",
+                        "name": "Sweet Wife",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/sweet-wife-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/sweet-wife-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Sweet Wife strain info",
+                        "strainId": 505287,
+                        "subtitle": null,
+                        "symbol": "Swf",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "og-blossom",
+                        "id": 505289,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": 0,
+                                "percentile50": 0,
+                                "percentile75": 0
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": 1,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": 19,
+                                "percentile50": 22,
+                                "percentile75": 25
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "THC Dominant",
+                        "description": "<p>OG Blossom is a <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain from Trilogene Seeds made by crossing <a href=\"/strains/cherry-og\">Cherry OG</a> with <a href=\"/strains/berry-blossom\">Berry Blossom</a>. This strain is high in CBD and smells like sweet raspberries and molasses. OG Blossom has a sweet berry inhale and a smooth exhale. This taste is similar, with bold raspberry and a hint of blueberry. Growers say OG Blossom is easy to grow. This strain has orange hairs and faded buds of purple and green.</p>",
+                        "descriptionPlain": "OG Blossom is a hybrid marijuana strain from Trilogene Seeds made by crossing Cherry OG with Berry Blossom. This strain is high in CBD and smells like sweet raspberries and molasses. OG Blossom has a sweet berry inhale and a smooth exhale. This taste is similar, with bold raspberry and a hint of blueberry. Growers say OG Blossom is easy to grow. This strain has orange hairs and faded buds of purple and green.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/og-blossom-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/og-blossom-flower.svg",
+                        "name": "OG Blossom",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/og-blossom-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/og-blossom-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "OG Blossom strain info",
+                        "strainId": 505289,
+                        "subtitle": null,
+                        "symbol": "obl",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {
+                            "caryophyllene": {
+                                "name": "caryophyllene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.1575
+                            },
+                            "humulene": {
+                                "name": "humulene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.055
+                            },
+                            "limonene": {
+                                "name": "limonene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.54
+                            },
+                            "linalool": {
+                                "name": "linalool",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.115
+                            },
+                            "myrcene": {
+                                "name": "myrcene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.48
+                            },
+                            "ocimene": {
+                                "name": "ocimene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.1525
+                            },
+                            "pinene": {
+                                "name": "pinene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.185
+                            },
+                            "terpinolene": {
+                                "name": "terpinolene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.085
+                            }
+                        },
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "berry-baoxom",
+                        "id": 505290,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Berry Baoxom is a CBD-dominant <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain from Trilogene Seeds. This strain is made by crossing <a href=\"/strains/berry-blossom\">Berry Blossom</a> with Baox. Berry Baoxom has an earthy aroma mixed with berry undertones and spices. The flavor is earthy and piney with a kiss of sweet berry. Growers say Berry Baoxom is a fast-growing plant with purple buds and tight pistils.</p>",
+                        "descriptionPlain": "Berry Baoxom is a CBD-dominant hybrid marijuana strain from Trilogene Seeds. This strain is made by crossing Berry Blossom with Baox. Berry Baoxom has an earthy aroma mixed with berry undertones and spices. The flavor is earthy and piney with a kiss of sweet berry. Growers say Berry Baoxom is a fast-growing plant with purple buds and tight pistils.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/berry-baoxom-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/berry-baoxom-flower.svg",
+                        "name": "Berry Baoxom",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/berry-baoxom-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/berry-baoxom-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Berry Baoxom strain info",
+                        "strainId": 505290,
+                        "subtitle": null,
+                        "symbol": "Bbx",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "cherry-sunrise",
+                        "id": 505291,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Cherry Sunrise is a CBD dominant <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain from Trilogene Seeds. This strain is made by crossing <a href=\"/strains/cherry-og\">Cherry OG</a> with Early Bird. Cherry Sunrise has a piney, smokey aroma mixed with cherry and citrus undertones. The flavor is earthy and tastes like molasses and cherries. Growers say Cherry Sunrise is easy to grow and has a large yield (1.5 &ndash; 4lbs per dry plant). Cherry Sunrise buds are dark green with a fading of yellow and black.</p>",
+                        "descriptionPlain": "Cherry Sunrise is a CBD dominant hybrid marijuana strain from Trilogene Seeds. This strain is made by crossing Cherry OG with Early Bird. Cherry Sunrise has a piney, smokey aroma mixed with cherry and citrus undertones. The flavor is earthy and tastes like molasses and cherries. Growers say Cherry Sunrise is easy to grow and has a large yield (1.5 \u2013 4lbs per dry plant). Cherry Sunrise buds are dark green with a fading of yellow and black.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/cherry-sunrise-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/cherry-sunrise-flower.svg",
+                        "name": "Cherry Sunrise",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/cherry-sunrise-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/cherry-sunrise-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Cherry Sunrise strain info",
+                        "strainId": 505291,
+                        "subtitle": null,
+                        "symbol": "Csr",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "blood-diamond-3b3c1a17a36d469e96b77997bc402291",
+                        "id": 505303,
+                        "aka": null,
+                        "averageRating": 5,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Blood Diamond is a <a href=\"//www.leafly.com/strains/lists/category/hybrid\">hybrid</a> marijuana strain. We&#39;re still learning about the effects and flavors of Blood Diamond. If you&#39;ve smoked this strain before, tell us about it by leaving a review.&nbsp;</p>",
+                        "descriptionPlain": "Blood Diamond is a hybrid marijuana strain. We're still learning about the effects and flavors of Blood Diamond. If you've smoked this strain before, tell us about it by leaving a review.\u00a0",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/blood-diamond-3b3c1a17a36d469e96b77997bc402291-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/blood-diamond-3b3c1a17a36d469e96b77997bc402291-flower.svg",
+                        "name": "Blood Diamond",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/blood-diamond-3b3c1a17a36d469e96b77997bc402291-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/blood-diamond-3b3c1a17a36d469e96b77997bc402291-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 1,
+                        "shortDescriptionPlain": "Blood Diamond strain info",
+                        "strainId": 505303,
+                        "subtitle": null,
+                        "symbol": "Bdn",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "seattle-sour-d",
+                        "id": 505305,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Seattle Sour D is a <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain bred by Seattle Chronic Seeds. This strain is created using two phenotypes of their own Super Sour CBD. The two are crossed to create a well-rounded 1:2 CBD/THC strain. Seattle Sour D has loud terps and provides an energetic high. While smoking this strain, you can expect flavors like diesel and gas, alongside a buzz that will work well for those looking to stimulate their appetite or manage digestive issues.</p>",
+                        "descriptionPlain": "Seattle Sour D is a hybrid marijuana strain bred by Seattle Chronic Seeds. This strain is created using two phenotypes of their own Super Sour CBD. The two are crossed to create a well-rounded 1:2 CBD/THC strain. Seattle Sour D has loud terps and provides an energetic high. While smoking this strain, you can expect flavors like diesel and gas, alongside a buzz that will work well for those looking to stimulate their appetite or manage digestive issues.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/seattle-sour-d-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/seattle-sour-d-flower.svg",
+                        "name": "Seattle Sour D",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/seattle-sour-d-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/seattle-sour-d-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Seattle Sour D strain info",
+                        "strainId": 505305,
+                        "subtitle": null,
+                        "symbol": "Sso",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "purple-paki-candy",
+                        "id": 505308,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": 0,
+                                "percentile50": 0,
+                                "percentile75": 0
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": 17,
+                                "percentile50": 17,
+                                "percentile75": 17
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": 0,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "THC Dominant",
+                        "description": "<p>Purple Paki Candy is a <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain made by crossing Ohio Candy Clone and <a href=\"/strains/pakistani-chitral-kush\">Pakistani Chitral Kush</a>. The combination makes a sweet treat that puts out gorgeous, purple buds with a sugary candy flavor profile.</p>",
+                        "descriptionPlain": "Purple Paki Candy is a hybrid marijuana strain made by crossing Ohio Candy Clone and Pakistani Chitral Kush. The combination makes a sweet treat that puts out gorgeous, purple buds with a sugary candy flavor profile.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/purple-paki-candy-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/purple-paki-candy-flower.svg",
+                        "name": "Purple Paki Candy",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/purple-paki-candy-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/purple-paki-candy-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Purple Paki Candy strain info",
+                        "strainId": 505308,
+                        "subtitle": null,
+                        "symbol": "Ppc",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {
+                            "caryophyllene": {
+                                "name": "caryophyllene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.22265
+                            },
+                            "humulene": {
+                                "name": "humulene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.06075
+                            },
+                            "limonene": {
+                                "name": "limonene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.171525
+                            },
+                            "linalool": {
+                                "name": "linalool",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.085625
+                            },
+                            "myrcene": {
+                                "name": "myrcene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.150925
+                            },
+                            "ocimene": {
+                                "name": "ocimene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.06
+                            },
+                            "pinene": {
+                                "name": "pinene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.055575
+                            },
+                            "terpinolene": {
+                                "name": "terpinolene",
+                                "description": "",
+                                "icon": "https://via.placeholder.com/150",
+                                "score": 0.08
+                            }
+                        },
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "chemryder-91",
+                        "id": 505315,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Chemryder 91&rsquo; is a potent <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain bred by crossing <a href=\"/strains/chemdawg-91\">Chem 91</a> with <a href=\"/strains/lowryder\">Lowryder</a>. This strain features a gassy, piney, and skunky flavor profile.</p>",
+                        "descriptionPlain": "Chemryder 91\u2019 is a potent hybrid marijuana strain bred by crossing Chem 91 with Lowryder. This strain features a gassy, piney, and skunky flavor profile.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/chemryder-91-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/chemryder-91-flower.svg",
+                        "name": "Chemryder 91",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/chemryder-91-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/chemryder-91-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": "Chemryder 91 strain info",
+                        "strainId": 505315,
+                        "subtitle": null,
+                        "symbol": "Chr",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    },
+                    {
+                        "slug": "nitro-candy",
+                        "id": 505179,
+                        "aka": null,
+                        "averageRating": 0,
+                        "cannabinoidDataProducerCount": 0,
+                        "cannabinoids": {
+                            "cbc": {
+                                "displayName": "CBC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbd": {
+                                "displayName": "CBD",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "cbg": {
+                                "displayName": "CBG",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thc": {
+                                "displayName": "THC",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            },
+                            "thcv": {
+                                "displayName": "THCV",
+                                "percentile25": null,
+                                "percentile50": null,
+                                "percentile75": null
+                            }
+                        },
+                        "category": "Hybrid",
+                        "chemotype": "Unknown",
+                        "description": "<p>Nitro Candy is a <a href=\"/strains/lists/category/hybrid\">hybrid</a> marijuana strain. We&rsquo;re still learning about the flavors and effects of Nitro Candy. If you&rsquo;ve smoked this strain before, tell us about it by leaving a review.</p>",
+                        "descriptionPlain": "Nitro Candy is a hybrid marijuana strain. We\u2019re still learning about the flavors and effects of Nitro Candy. If you\u2019ve smoked this strain before, tell us about it by leaving a review.",
+                        "distanceMi": null,
+                        "effects": {},
+                        "energizeScore": null,
+                        "flowerImagePng": "https://public.leafly.com/strains/flowers/nitro-candy-flower.png",
+                        "flowerImageSvg": "https://public.leafly.com/strains/flowers/nitro-candy-flower.svg",
+                        "name": "Nitro Candy",
+                        "nucleusImagePng": "https://public.leafly.com/strains/flowers/nitro-candy-nucleus.png",
+                        "nucleusImageSvg": "https://public.leafly.com/strains/flowers/nitro-candy-nucleus.svg",
+                        "nugImage": null,
+                        "nugImageAltText": null,
+                        "phenotype": "Hybrid",
+                        "populationRank": null,
+                        "reviewCount": 0,
+                        "shortDescriptionPlain": null,
+                        "strainId": 505179,
+                        "subtitle": null,
+                        "symbol": "Ntc",
+                        "terpeneDataProducerCount": 0,
+                        "terps": {},
+                        "topEffect": null,
+                        "topTerp": null
+                    }
+                ],
+                "totalCount": 5153,
+                "tags": {
+                    "category": [
+                        {
+                            "displayName": "Indica",
+                            "slug": "indica",
+                            "category_slug": "categories"
+                        },
+                        {
+                            "displayName": "Hybrid",
+                            "slug": "hybrid",
+                            "category_slug": "categories"
+                        },
+                        {
+                            "displayName": "Sativa",
+                            "slug": "sativa",
+                            "category_slug": "categories"
+                        }
+                    ],
+                    "effect": [
+                        {
+                            "displayName": "Aroused",
+                            "slug": "aroused",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Creative",
+                            "slug": "creative",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Energetic",
+                            "slug": "energetic",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Euphoric",
+                            "slug": "euphoric",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Focused",
+                            "slug": "focused",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Giggly",
+                            "slug": "giggly",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Happy",
+                            "slug": "happy",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Hungry",
+                            "slug": "hungry",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Relaxed",
+                            "slug": "relaxed",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Sleepy",
+                            "slug": "sleepy",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Talkative",
+                            "slug": "talkative",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Tingly",
+                            "slug": "tingly",
+                            "category_slug": "effects"
+                        },
+                        {
+                            "displayName": "Uplifted",
+                            "slug": "uplifted",
+                            "category_slug": "effects"
+                        }
+                    ],
+                    "flavor": [
+                        {
+                            "displayName": "Ammonia",
+                            "slug": "ammonia",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Apple",
+                            "slug": "apple",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Apricot",
+                            "slug": "apricot",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Berry",
+                            "slug": "berry",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Blueberry",
+                            "slug": "blueberry",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Blue Cheese",
+                            "slug": "blue-cheese",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Butter",
+                            "slug": "butter",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Cheese",
+                            "slug": "cheese",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Chemical",
+                            "slug": "chemical",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Chestnut",
+                            "slug": "chestnut",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Citrus",
+                            "slug": "citrus",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Coffee",
+                            "slug": "coffee",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Diesel",
+                            "slug": "diesel",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Earthy",
+                            "slug": "earthy",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Flowery",
+                            "slug": "flowery",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Grape",
+                            "slug": "grape",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Grapefruit",
+                            "slug": "grapefruit",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Honey",
+                            "slug": "honey",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Lavender",
+                            "slug": "lavender",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Lemon",
+                            "slug": "lemon",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Lime",
+                            "slug": "lime",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Mango",
+                            "slug": "mango",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Menthol",
+                            "slug": "menthol",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Mint",
+                            "slug": "mint",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Nutty",
+                            "slug": "nutty",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Orange",
+                            "slug": "orange",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Peach",
+                            "slug": "peach",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Pear",
+                            "slug": "pear",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Pepper",
+                            "slug": "pepper",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Pine",
+                            "slug": "pine",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Pineapple",
+                            "slug": "pineapple",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Plum",
+                            "slug": "plum",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Pungent",
+                            "slug": "pungent",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Rose",
+                            "slug": "rose",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Sage",
+                            "slug": "sage",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Skunk",
+                            "slug": "skunk",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Spicy/Herbal",
+                            "slug": "spicy-herbal",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Strawberry",
+                            "slug": "strawberry",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Sweet",
+                            "slug": "sweet",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Tar",
+                            "slug": "tar",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Tea",
+                            "slug": "tea",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Tobacco",
+                            "slug": "tobacco",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Tree fruit",
+                            "slug": "tree-fruit",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Tropical",
+                            "slug": "tropical",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Vanilla",
+                            "slug": "vanilla",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Violet",
+                            "slug": "violet",
+                            "category_slug": "flavors"
+                        },
+                        {
+                            "displayName": "Woody",
+                            "slug": "woody",
+                            "category_slug": "flavors"
+                        }
+                    ],
+                    "condition": [
+                        {
+                            "displayName": "ADD/ADHD",
+                            "slug": "add-adhd",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Alzheimer's",
+                            "slug": "alzheimers",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Anorexia",
+                            "slug": "anorexia",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Anxiety",
+                            "slug": "anxiety",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Arthritis",
+                            "slug": "arthritis",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Asthma",
+                            "slug": "asthma",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Bipolar disorder",
+                            "slug": "bipolar-disorder",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Cachexia",
+                            "slug": "cachexia",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Cancer",
+                            "slug": "cancer",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Crohn's disease",
+                            "slug": "crohns-disease",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Epilepsy",
+                            "slug": "epilepsy",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Fibromyalgia",
+                            "slug": "fibromyalgia",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Gastrointestinal disorder",
+                            "slug": "gastrointestinal-disorder",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Glaucoma",
+                            "slug": "glaucoma",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "HIV/AIDS",
+                            "slug": "hiv-aids",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Hypertension",
+                            "slug": "hypertension",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Migraines",
+                            "slug": "migraines",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Multiple sclerosis",
+                            "slug": "multiple-sclerosis",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Muscular dystrophy",
+                            "slug": "muscular-dystrophy",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Parkinson's",
+                            "slug": "parkinsons",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Phantom limb pain",
+                            "slug": "phantom-limb-pain",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "PMS",
+                            "slug": "pms",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "PTSD",
+                            "slug": "ptsd",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Spinal cord injury",
+                            "slug": "spinal-cord-injury",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Tinnitus",
+                            "slug": "tinnitus",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Tourette's syndrome",
+                            "slug": "tourettes-syndrome",
+                            "category_slug": "conditions"
+                        },
+                        {
+                            "displayName": "Cramps",
+                            "slug": "cramps",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Depression",
+                            "slug": "depression",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Eye pressure",
+                            "slug": "eye-pressure",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Fatigue",
+                            "slug": "fatigue",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Headaches",
+                            "slug": "headaches",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Inflammation",
+                            "slug": "inflammation",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Insomnia",
+                            "slug": "insomnia",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Lack of appetite",
+                            "slug": "lack-of-appetite",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Muscle spasms",
+                            "slug": "muscle-spasms",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Nausea",
+                            "slug": "nausea",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Pain",
+                            "slug": "pain",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Seizures",
+                            "slug": "seizures",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Spasticity",
+                            "slug": "spasticity",
+                            "category_slug": "symptoms"
+                        },
+                        {
+                            "displayName": "Stress",
+                            "slug": "stress",
+                            "category_slug": "symptoms"
+                        }
+                    ],
+                    "symptom": [
+                        {
+                            "displayName": "Anxious",
+                            "slug": "anxious",
+                            "category_slug": "negatives"
+                        },
+                        {
+                            "displayName": "Dizzy",
+                            "slug": "dizzy",
+                            "category_slug": "negatives"
+                        },
+                        {
+                            "displayName": "Dry eyes",
+                            "slug": "dry-eyes",
+                            "category_slug": "negatives"
+                        },
+                        {
+                            "displayName": "Dry mouth",
+                            "slug": "dry-mouth",
+                            "category_slug": "negatives"
+                        },
+                        {
+                            "displayName": "Headache",
+                            "slug": "headache",
+                            "category_slug": "negatives"
+                        },
+                        {
+                            "displayName": "Paranoid",
+                            "slug": "paranoid",
+                            "category_slug": "negatives"
+                        }
+                    ]
+                },
+                "feelingsFiltered": [],
+                "canonicalUrl": "https://www.leafly.com/strains?page=147",
+                "pageUrl": "https://www.leafly.com/strains?page=147",
+                "sort": "popular",
+                "page": 147,
+                "error": {}
+            }
+        },
+        "page": "/strains",
+        "query": {
+            "page": "147"
+        },
+        "buildId": "sxgKAycpDWb1kEy6Cr8aB",
+        "assetPrefix": "https://public.leafly.com/web-strain-explorer",
+        "runtimeConfig": {
+            "SELF_HOSTNAME": "https://www.leafly.com",
+            "SELF_CA_HOSTNAME": "https://www.leafly.ca",
+            "CEPHALOPOD": "https://www.leafly.com",
+            "CONSUMER_API": "https://consumer-api.leafly.com/api",
+            "IMGIX_PUBLIC_URL": "https://leafly-public.imgix.net",
+            "IMGIX_IMAGES_URL": "https://images.leafly.com",
+            "IMGIX_CMS_STAGING_URL": "https://leafly-cms-staging.imgix.net",
+            "IMGIX_CMS_PRODUCTION_URL": " https://leafly-cms-production.imgix.net",
+            "ROLLBAR_POST_CLIENT_ITEM_TOKEN": "4687b93bfd4b4ffa9c17202c9509e99a",
+            "ENVIRONMENT": "production"
+        },
+        "isFallback": false,
+        "gssp": true,
+        "customServer": true,
+        "appGip": true,
+        "head": [
+            [
+                "meta",
+                {
+                    "charSet": "utf-8"
+                }
+            ],
+            [
+                "meta",
+                {
+                    "name": "viewport",
+                    "content": "width=device-width, initial-scale=1, minimum-scale=1, user-scalable=yes"
+                }
+            ],
+            [
+                "title",
+                {
+                    "children": "All marijuana strains | Leafly"
+                }
+            ],
+            [
+                "link",
+                {
+                    "rel": "canonical",
+                    "href": "https://www.leafly.com/strains?page=147"
+                }
+            ],
+            [
+                "link",
+                {
+                    "rel": "alternate",
+                    "href": "https://www.leafly.com/strains",
+                    "hrefLang": "en-us"
+                }
+            ],
+            [
+                "link",
+                {
+                    "rel": "alternate",
+                    "href": "https://www.leafly.ca/strains",
+                    "hrefLang": "en-ca"
+                }
+            ],
+            [
+                "meta",
+                {
+                    "name": "description",
+                    "content": "Use this list to browse through all cannabis strains, whether indica, sativa, or hybrid. Click through to discover and learn more about each of these different marijuana strains on Leafly."
+                }
+            ],
+            [
+                "meta",
+                {
+                    "property": "og:url",
+                    "content": "https://www.leafly.com/strains?page=147"
+                }
+            ],
+            [
+                "meta",
+                {
+                    "property": "og:description",
+                    "content": "Use this list to browse through all cannabis strains, whether indica, sativa, or hybrid. Click through to disc..."
+                }
+            ],
+            [
+                "meta",
+                {
+                    "property": "og:title",
+                    "content": "See a List of All Cannabis Strains | Leafly"
+                }
+            ],
+            [
+                "meta",
+                {
+                    "property": "og:image",
+                    "content": "https://leafly-public.s3-us-west-2.amazonaws.com/web-strain-explorer/explore-og-image.png"
+                }
+            ]
+        ]
+    }
+]
